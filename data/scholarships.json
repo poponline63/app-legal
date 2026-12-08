@@ -1,42 +1,8 @@
 {
-  "version": 30,
-  "updatedAt": "2026-11-09",
+  "version": 31,
+  "updatedAt": "2026-12-07",
   "deadlinesVerifiedAs": "2026-09",
   "scholarships": [
-    {
-      "id": 2,
-      "name": "Jack Kent Cooke Foundation College Scholarship",
-      "organization": "Jack Kent Cooke Foundation",
-      "amount": 55000,
-      "amountLabel": "Up to $55,000/year",
-      "deadline": "2026-11-11",
-      "description": "Last-dollar award for high-achieving seniors with financial need, covering up to $55,000 a year toward tuition, living expenses, books, and fees.",
-      "url": "https://www.jkcf.org/our-scholarships/college-scholarship-program/",
-      "eligibility": {
-        "gpa_min": 3.5,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "national",
-        "high-value",
-        "need-based"
-      ],
-      "verifiedAt": "2026-08-06"
-    },
     {
       "id": 3,
       "name": "The Gates Scholarship",
@@ -147,40 +113,6 @@
         "need-based",
         "first-gen",
         "deadline-approx"
-      ],
-      "verifiedAt": "2026-08-06"
-    },
-    {
-      "id": 7,
-      "name": "Elks Most Valuable Student Scholarship",
-      "organization": "Elks National Foundation",
-      "amount": 50000,
-      "amountLabel": "$4,000 to $50,000",
-      "deadline": "2026-11-15",
-      "description": "Based on scholarship, leadership, and financial need. 500 four-year awards each year, with top scholars receiving up to $50,000.",
-      "url": "https://www.elks.org/scholars/scholarships/mvs.cfm",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "national",
-        "need-based",
-        "leadership"
       ],
       "verifiedAt": "2026-08-06"
     },
@@ -990,46 +922,6 @@
       "deadlineApprox": true
     },
     {
-      "id": 45,
-      "name": "Critical Language Scholarship",
-      "organization": "U.S. Department of State",
-      "amount": 12000,
-      "amountLabel": "Fully funded summer program",
-      "deadline": "2026-11-17",
-      "description": "A fully funded overseas summer language institute in one of thirteen critical languages. No prior language study is required for several of them.",
-      "url": "https://clscholarship.org/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "study-abroad",
-        "language",
-        "federal",
-        "summer"
-      ],
-      "verifiedAt": "2026-08-06",
-      "deadlineApprox": true
-    },
-    {
       "id": 46,
       "name": "Beinecke Scholarship",
       "organization": "Sperry Fund",
@@ -1103,50 +995,6 @@
         "stem",
         "internship",
         "federal"
-      ],
-      "verifiedAt": "2026-08-06",
-      "deadlineApprox": true
-    },
-    {
-      "id": 48,
-      "name": "DoD SMART Scholarship",
-      "organization": "Department of Defense",
-      "amount": 100000,
-      "amountLabel": "Full tuition plus stipend",
-      "deadline": "2026-12-01",
-      "description": "Full tuition, a yearly stipend, and guaranteed civilian employment with the Department of Defense after graduation, in exchange for a service commitment.",
-      "url": "https://www.smartscholarship.org/smart",
-      "eligibility": {
-        "gpa_min": 3,
-        "grade_levels": [
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "stem",
-          "engineering",
-          "computer_science"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "stem",
-        "full-ride",
-        "federal",
-        "job-guarantee"
       ],
       "verifiedAt": "2026-08-06",
       "deadlineApprox": true
@@ -1229,42 +1077,6 @@
       "deadlineApprox": true
     },
     {
-      "id": 53,
-      "name": "Phi Theta Kappa Scholarships",
-      "organization": "Phi Theta Kappa Honor Society",
-      "amount": 5000,
-      "amountLabel": "Varies by award",
-      "deadline": "2026-12-01",
-      "description": "A family of transfer and completion scholarships for community college students who are Phi Theta Kappa members, including the Coca-Cola Leaders of Promise award.",
-      "url": "https://www.ptk.org/scholarships/how-our-scholarships-work/",
-      "eligibility": {
-        "gpa_min": 3.5,
-        "grade_levels": [
-          "college_freshman",
-          "college_sophomore"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "community-college",
-        "transfer",
-        "membership"
-      ],
-      "verifiedAt": "2026-08-06",
-      "deadlineApprox": true
-    },
-    {
       "id": 54,
       "name": "Tau Beta Pi Scholarships",
       "organization": "Tau Beta Pi Engineering Honor Society",
@@ -1336,47 +1148,6 @@
       "tags": [
         "engineering",
         "membership"
-      ],
-      "verifiedAt": "2026-08-06",
-      "deadlineApprox": true
-    },
-    {
-      "id": 56,
-      "name": "SAE International Scholarships",
-      "organization": "SAE International",
-      "amount": 10000,
-      "amountLabel": "Varies by award",
-      "deadline": "2026-12-01",
-      "description": "Engineering scholarships from the mobility engineering society, including awards for incoming freshmen in accredited engineering programs.",
-      "url": "https://www.sae.org/participate/scholarships",
-      "eligibility": {
-        "gpa_min": 3,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "engineering"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "engineering",
-        "automotive",
-        "aerospace"
       ],
       "verifiedAt": "2026-08-06",
       "deadlineApprox": true
@@ -1931,50 +1702,6 @@
         "engineering",
         "need-based",
         "renewable"
-      ],
-      "verifiedAt": "2026-08-06",
-      "deadlineApprox": true
-    },
-    {
-      "id": 70,
-      "name": "Google Student Scholarships",
-      "organization": "Google",
-      "amount": 10000,
-      "amountLabel": "Varies by program",
-      "deadline": "2026-12-05",
-      "description": "A set of scholarships from Google for computing students, including Generation Google and awards for students with disabilities and veterans.",
-      "url": "https://buildyourfuture.withgoogle.com/scholarships",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "computer_science",
-          "stem",
-          "engineering"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "computer-science",
-        "technology",
-        "diversity"
       ],
       "verifiedAt": "2026-08-06",
       "deadlineApprox": true
@@ -3665,49 +3392,6 @@
       "deadlineApprox": true
     },
     {
-      "id": 115,
-      "name": "Dow Jones News Fund Internships",
-      "organization": "Dow Jones News Fund",
-      "amount": 1500,
-      "amountLabel": "Paid internship plus $1,500 award",
-      "deadline": "2026-11-14",
-      "description": "Paid summer newsroom internships in data journalism, business reporting, digital media, and audience engagement, with a scholarship award on completion.",
-      "url": "https://dowjonesnewsfund.org/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "liberal_arts",
-          "business",
-          "computer_science"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "journalism",
-        "internship",
-        "paid"
-      ],
-      "verifiedAt": "2026-08-06",
-      "deadlineApprox": true
-    },
-    {
       "id": 116,
       "name": "APIA Scholars Scholarship",
       "organization": "Asian and Pacific Islander American Scholars",
@@ -4477,41 +4161,6 @@
       "deadlineApprox": true
     },
     {
-      "id": 136,
-      "name": "AAUW Fellowships and Grants",
-      "organization": "American Association of University Women",
-      "amount": 20000,
-      "amountLabel": "$2,000 to $50,000",
-      "deadline": "2026-11-15",
-      "description": "Fellowships and grants for women pursuing graduate and postgraduate study, career development, and community action projects.",
-      "url": "https://www.aauw.org/resources/programs/fellowships-grants/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": "female",
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "women",
-        "graduate",
-        "research"
-      ],
-      "verifiedAt": "2026-08-06",
-      "deadlineApprox": true
-    },
-    {
       "id": 137,
       "name": "P.E.O. Scholarships, Grants, and Awards",
       "organization": "P.E.O. International",
@@ -4547,83 +4196,6 @@
         "women",
         "graduate",
         "need-based"
-      ],
-      "verifiedAt": "2026-08-06",
-      "deadlineApprox": true
-    },
-    {
-      "id": 138,
-      "name": "Zonta Amelia Earhart Fellowship",
-      "organization": "Zonta International",
-      "amount": 10000,
-      "amountLabel": "$10,000",
-      "deadline": "2026-11-15",
-      "description": "For women pursuing doctoral degrees in aerospace related sciences and engineering, awarded to thirty fellows worldwide each year.",
-      "url": "https://www.zonta.org/Web/Programs/Education/Amelia_Earhart_Fellowship.aspx",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": "female",
-        "majors": [
-          "engineering",
-          "stem"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "women",
-        "graduate",
-        "aerospace",
-        "stem"
-      ],
-      "verifiedAt": "2026-08-06",
-      "deadlineApprox": true
-    },
-    {
-      "id": 139,
-      "name": "Soroptimist Live Your Dream Awards",
-      "organization": "Soroptimist International of the Americas",
-      "amount": 16000,
-      "amountLabel": "Up to $16,000",
-      "deadline": "2026-11-15",
-      "description": "For women who are the primary financial support for their families and are enrolled in a vocational or undergraduate program.",
-      "url": "https://www.soroptimist.org/our-work/live-your-dream-awards/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": "female",
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "women",
-        "need-based",
-        "nontraditional"
       ],
       "verifiedAt": "2026-08-06",
       "deadlineApprox": true
@@ -4741,51 +4313,6 @@
         "women",
         "need-based",
         "survivors"
-      ],
-      "verifiedAt": "2026-08-06",
-      "deadlineApprox": true
-    },
-    {
-      "id": 143,
-      "name": "Women in Aviation International Scholarships",
-      "organization": "Women in Aviation International",
-      "amount": 25000,
-      "amountLabel": "Varies by award",
-      "deadline": "2026-11-14",
-      "description": "More than a hundred scholarships each year for WAI members pursuing flight training, aviation maintenance, and aerospace degrees.",
-      "url": "https://www.wai.org/scholarships",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "engineering",
-          "stem",
-          "undecided"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "aviation",
-        "women",
-        "membership",
-        "technical"
       ],
       "verifiedAt": "2026-08-06",
       "deadlineApprox": true
@@ -5019,42 +4546,6 @@
         "rotc",
         "full-ride",
         "renewable"
-      ],
-      "verifiedAt": "2026-08-06",
-      "deadlineApprox": true
-    },
-    {
-      "id": 152,
-      "name": "American Legion Oratorical Contest",
-      "organization": "The American Legion",
-      "amount": 25000,
-      "amountLabel": "Up to $25,000",
-      "deadline": "2026-12-01",
-      "description": "A public speaking competition on the United States Constitution for high school students, with awards at post, state, and national levels.",
-      "url": "https://www.legion.org/get-involved/youth-programs/oratorical-contest",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_junior",
-          "high_school_senior"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "speech",
-        "civics",
-        "competition"
       ],
       "verifiedAt": "2026-08-06",
       "deadlineApprox": true
@@ -5834,48 +5325,6 @@
       "deadlineApprox": true
     },
     {
-      "id": 175,
-      "name": "Ohio College Opportunity Grant",
-      "organization": "Ohio Department of Higher Education",
-      "amount": 6000,
-      "amountLabel": "Varies by need",
-      "deadline": "2027-06-30",
-      "description": "Need based grant for Ohio residents attending eligible Ohio and Pennsylvania institutions, awarded from the FAFSA.",
-      "url": "https://highered.ohio.gov/students/pay-for-college/ohio-grants-scholarships/ocog/ocog",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior"
-        ],
-        "states": [
-          "Ohio"
-        ],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "need",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "ohio",
-        "state-grant",
-        "need-based",
-        "renewable"
-      ],
-      "verifiedAt": "2026-09-02",
-      "deadlineApprox": true
-    },
-    {
       "id": 176,
       "name": "Georgia HOPE and Zell Miller Scholarships",
       "organization": "Georgia Student Finance Commission",
@@ -6080,43 +5529,6 @@
         "education",
         "teaching",
         "renewable"
-      ],
-      "verifiedAt": "2026-08-06",
-      "deadlineApprox": true
-    },
-    {
-      "id": 182,
-      "name": "Robertson Scholars Leadership Program",
-      "organization": "Robertson Scholars",
-      "amount": 120000,
-      "amountLabel": "Full cost at Duke or UNC",
-      "deadline": "2026-11-15",
-      "description": "A full ride at Duke or the University of North Carolina at Chapel Hill with access to both campuses, plus funded summer experiences.",
-      "url": "https://robertsonscholars.org/",
-      "eligibility": {
-        "gpa_min": 3.5,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": true,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "full-ride",
-        "high-value",
-        "leadership",
-        "duke",
-        "unc"
       ],
       "verifiedAt": "2026-08-06",
       "deadlineApprox": true
@@ -6938,45 +6350,6 @@
         "trades",
         "aviation",
         "avionics"
-      ],
-      "verifiedAt": "2026-08-10",
-      "deadlineApprox": true
-    },
-    {
-      "id": 208,
-      "name": "American Culinary Federation Scholarships",
-      "organization": "American Culinary Federation",
-      "amount": 2500,
-      "amountLabel": "$1,000 to $5,000",
-      "deadline": "2027-03-15",
-      "description": "Scholarships for students enrolled in accredited culinary and pastry programs.",
-      "url": "https://www.acfchefs.org/ACF/Education/Scholarships/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "trades",
-        "culinary",
-        "hospitality"
       ],
       "verifiedAt": "2026-08-10",
       "deadlineApprox": true
@@ -8021,41 +7394,6 @@
       "deadlineApprox": true
     },
     {
-      "id": 239,
-      "name": "Stamps Scholars",
-      "organization": "Stamps Scholars",
-      "amount": 15000,
-      "amountLabel": "Up to full cost of attendance",
-      "deadline": "2026-12-01",
-      "description": "Merit scholarships awarded through partner colleges covering tuition and enrichment funds.",
-      "url": "https://www.stampsscholars.org/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "merit",
-        "high-value",
-        "renewable"
-      ],
-      "verifiedAt": "2026-08-10",
-      "deadlineApprox": true
-    },
-    {
       "id": 240,
       "name": "Jimmy Rane Foundation Scholarship",
       "organization": "Jimmy Rane Foundation",
@@ -8171,44 +7509,6 @@
         "technology"
       ],
       "verifiedAt": "2026-08-10",
-      "deadlineApprox": true
-    },
-    {
-      "id": 243,
-      "name": "AAHD Frederick J. Krause Scholarship",
-      "organization": "American Association on Health and Disability",
-      "amount": 1000,
-      "amountLabel": "$1,000",
-      "deadline": "2026-11-15",
-      "description": "Scholarships for students with disabilities, with a focus on health and disability related fields.",
-      "url": "https://aahd.us/initiatives/scholarship/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "disability",
-        "healthcare"
-      ],
-      "verifiedAt": "2026-09-02",
       "deadlineApprox": true
     },
     {
@@ -8531,48 +7831,6 @@
         "stem",
         "engineering",
         "membership"
-      ],
-      "verifiedAt": "2026-08-10",
-      "deadlineApprox": true
-    },
-    {
-      "id": 252,
-      "name": "ASSP Foundation Scholarships",
-      "organization": "American Society of Safety Professionals Foundation",
-      "amount": 3000,
-      "amountLabel": "$1,000 to $10,000",
-      "deadline": "2026-12-01",
-      "description": "Scholarships for students studying occupational safety and health.",
-      "url": "https://foundation.assp.org/academic-scholarships/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "stem",
-          "engineering"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "stem",
-        "safety",
-        "engineering"
       ],
       "verifiedAt": "2026-08-10",
       "deadlineApprox": true
@@ -9221,46 +8479,6 @@
       "deadlineApprox": true
     },
     {
-      "id": 269,
-      "name": "APTA Scholarships and Awards",
-      "organization": "American Physical Therapy Association",
-      "amount": 5000,
-      "amountLabel": "Varies",
-      "deadline": "2026-12-01",
-      "description": "Scholarships and awards for physical therapy and physical therapist assistant students.",
-      "url": "https://www.apta.org/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "healthcare"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "healthcare",
-        "physical-therapy"
-      ],
-      "verifiedAt": "2026-08-10",
-      "deadlineApprox": true
-    },
-    {
       "id": 270,
       "name": "ASHFoundation Graduate Scholarships",
       "organization": "American Speech Language Hearing Foundation",
@@ -9872,41 +9090,6 @@
       "tags": [
         "library-science",
         "graduate"
-      ],
-      "verifiedAt": "2026-08-10",
-      "deadlineApprox": true
-    },
-    {
-      "id": 286,
-      "name": "National Honor Society Scholarship",
-      "organization": "National Honor Society",
-      "amount": 3200,
-      "amountLabel": "$3,200 to $25,000",
-      "deadline": "2026-12-04",
-      "description": "Scholarships for National Honor Society senior members demonstrating scholarship and service.",
-      "url": "https://www.nationalhonorsociety.org/the-nhs-scholarship/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": true,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "merit",
-        "service",
-        "membership"
       ],
       "verifiedAt": "2026-08-10",
       "deadlineApprox": true
@@ -10620,84 +9803,6 @@
       "verifiedAt": "2026-08-19"
     },
     {
-      "name": "Point Foundation Flagship Scholarship",
-      "organization": "Point Foundation (National LGBTQ Scholarship Fund)",
-      "amount": 15000,
-      "amountLabel": "Need-based (renewable)",
-      "deadline": "2026-11-20",
-      "description": "The nation's largest LGBTQ+ scholarship. Need-based financial support renewable for up to four years, plus mentorship, leadership training, and community, for LGBTQ+ and ally students pursuing undergraduate, graduate, or professional degrees.",
-      "url": "https://pointfoundation.org/scholarships/flagship",
-      "category": "identity",
-      "noEssay": false,
-      "renewable": true,
-      "eligibility": {
-        "gpa_min": 0,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "tags": [
-        "lgbtq",
-        "need-based",
-        "renewable",
-        "mentorship"
-      ],
-      "id": 311,
-      "verifiedAt": "2026-08-19"
-    },
-    {
-      "name": "Soroptimist Live Your Dream Award",
-      "organization": "Soroptimist International of the Americas",
-      "amount": 16000,
-      "amountLabel": "Up to $16,000",
-      "deadline": "2026-11-15",
-      "description": "For women who are the primary financial support for their families (including single mothers) and are enrolled in or accepted to an undergraduate or vocational program. Cash awards for tuition, books, childcare, or transportation. Over $3M awarded yearly.",
-      "url": "https://www.liveyourdream.org/our-dream/opportunity-through-education/education-grants.html",
-      "category": "identity",
-      "noEssay": false,
-      "renewable": false,
-      "eligibility": {
-        "gpa_min": 0,
-        "grade_levels": [
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": "female",
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "tags": [
-        "single-parent",
-        "women",
-        "need-based",
-        "vocational"
-      ],
-      "id": 312,
-      "verifiedAt": "2026-08-19"
-    },
-    {
       "name": "AWS Foundation Welding Scholarships",
       "organization": "American Welding Society Foundation",
       "amount": 5000,
@@ -11194,46 +10299,6 @@
       ]
     },
     {
-      "id": 370,
-      "name": "Office of Navajo Nation Scholarship & Financial Assistance",
-      "organization": "Navajo Nation (ONNSFA)",
-      "amount": 3000,
-      "amountLabel": "Varies",
-      "deadline": "2026-11-25",
-      "description": "Need-based financial assistance for enrolled members of the Navajo Nation admitted to accredited postsecondary institutions. The winter/spring term application closes November 25.",
-      "url": "https://onnsfa.org/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior"
-        ],
-        "states": [
-          "Arizona"
-        ],
-        "ethnicity": [
-          "native_american"
-        ],
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "state",
-        "renewable"
-      ]
-    },
-    {
       "id": 371,
       "name": "Earn to Learn Matched Savings Scholarship",
       "organization": "Earn to Learn (Arizona)",
@@ -11333,41 +10398,6 @@
         "athletics": false
       },
       "category": "merit",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "state",
-        "deadline-approx"
-      ]
-    },
-    {
-      "id": 374,
-      "name": "Arizona BPW Foundation Scholarship",
-      "organization": "Arizona Business and Professional Women's Foundation",
-      "amount": 3000,
-      "amountLabel": "Up to $3,000",
-      "deadline": "2026-11-21",
-      "description": "Scholarships for Arizona women age 19 and older returning to an Arizona community college to improve job prospects or advance their careers.",
-      "url": "https://arizonabpwfoundation.org/scholarships/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "college_freshman",
-          "college_sophomore"
-        ],
-        "states": [
-          "Arizona"
-        ],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": "female",
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "community",
       "noEssay": false,
       "renewable": false,
       "tags": [
@@ -12266,45 +11296,6 @@
       ]
     },
     {
-      "id": 399,
-      "name": "Edison Scholars Program",
-      "organization": "Edison International (Southern California Edison)",
-      "amount": 50000,
-      "amountLabel": "$50,000",
-      "deadline": "2026-12-05",
-      "description": "Awards $50,000 college scholarships to 30 high school seniors in Southern California Edison's service area who plan to attend a four-year college and pursue a STEM major. Applicants must demonstrate financial need.",
-      "url": "https://www.edison.com/community/edison-scholars",
-      "eligibility": {
-        "gpa_min": 3,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "California"
-        ],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "stem",
-          "engineering",
-          "computer_science"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "local",
-        "high-value",
-        "deadline-approx"
-      ]
-    },
-    {
       "id": 400,
       "name": "SoCalGas Scholarship Program",
       "organization": "Southern California Gas Company",
@@ -12864,40 +11855,6 @@
       ]
     },
     {
-      "id": 415,
-      "name": "Rotary Club of Ignacio Scholarships",
-      "organization": "Rotary Club of Ignacio (Novato)",
-      "amount": 2000,
-      "amountLabel": "$2,000",
-      "deadline": "2027-04-19",
-      "description": "Five $2,000 scholarships for graduating high school seniors from Novato-area high schools, awarded by the Rotary Club of Ignacio.",
-      "url": "https://ignaciorotary.org/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "California"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": true,
-        "athletics": false
-      },
-      "category": "community",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "local",
-        "deadline-approx"
-      ]
-    },
-    {
       "id": 416,
       "name": "Belmont Redwood Shores Rotary Scholarship",
       "organization": "Rotary Club of Belmont and Redwood Shores",
@@ -13041,47 +11998,6 @@
       "renewable": false,
       "tags": [
         "state",
-        "deadline-approx"
-      ]
-    },
-    {
-      "id": 420,
-      "name": "Asian Pacific Community Fund Scholarships",
-      "organization": "Asian Pacific Community Fund",
-      "amount": 20000,
-      "amountLabel": "Up to $20,000",
-      "deadline": "2027-04-20",
-      "description": "A portfolio of scholarships (17 programs) for high school seniors and college students in Southern California, with awards up to $20,000, serving Asian American and Pacific Islander communities.",
-      "url": "https://www.apcf.org/current-2026-apcf-scholarships",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior"
-        ],
-        "states": [
-          "California"
-        ],
-        "ethnicity": [
-          "asian",
-          "pacific_islander"
-        ],
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "local",
-        "high-value",
         "deadline-approx"
       ]
     },
@@ -13412,48 +12328,6 @@
         "state",
         "renewable",
         "deadline-approx"
-      ]
-    },
-    {
-      "id": 431,
-      "name": "Minority Teacher Education Scholarship",
-      "organization": "Florida Fund for Minority Teachers",
-      "amount": 4000,
-      "amountLabel": "$4,000/yr",
-      "deadline": "2026-11-30",
-      "description": "A $4,000 per year award ($2,000 per semester) for Florida-resident minority juniors in a state-approved educator preparation program. Recipients agree to teach one year in a Florida public school per year of funding.",
-      "url": "https://www.ffmt.org/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "college_junior",
-          "college_senior"
-        ],
-        "states": [
-          "Florida"
-        ],
-        "ethnicity": [
-          "african_american",
-          "hispanic",
-          "asian",
-          "native_american"
-        ],
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "education"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "state",
-        "renewable"
       ]
     },
     {
@@ -14491,42 +13365,6 @@
         "athletics": false
       },
       "category": "stem",
-      "noEssay": true,
-      "renewable": true,
-      "tags": [
-        "state",
-        "renewable",
-        "deadline-approx"
-      ]
-    },
-    {
-      "id": 463,
-      "name": "New York State Opportunity Promise Scholarship",
-      "organization": "New York State Higher Education Services Corporation (HESC)",
-      "amount": 5000,
-      "amountLabel": "Free community college tuition",
-      "deadline": "2026-12-01",
-      "description": "Free community college tuition for New York residents ages 25 to 55 with no prior college degree who enroll at least half-time in a high-demand associate degree program and complete it within 10 semesters.",
-      "url": "https://www.cuny.edu/financial-aid/scholarships/new-york-state-scholarships/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "college_freshman",
-          "college_sophomore"
-        ],
-        "states": [
-          "New York"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "need",
       "noEssay": true,
       "renewable": true,
       "tags": [
@@ -16666,41 +15504,6 @@
       ]
     },
     {
-      "id": 524,
-      "name": "American Legion Department of PA High School Oratorical Contest",
-      "organization": "The American Legion, Department of Pennsylvania",
-      "amount": 7500,
-      "amountLabel": "$7,500 (state winner)",
-      "deadline": "2026-12-01",
-      "description": "A speech competition for Pennsylvania students in grades 9-12 on the U.S. Constitution; the state Department winner receives $7,500 (runners-up $5,000 and $4,000), with additional national scholarships for advancing.",
-      "url": "https://pa-legion.com/wp-content/uploads/2025/08/2026-oratorical-brochure-1.pdf",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_junior",
-          "high_school_senior"
-        ],
-        "states": [
-          "Pennsylvania"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "creative",
-      "noEssay": true,
-      "renewable": false,
-      "tags": [
-        "state",
-        "deadline-approx"
-      ]
-    },
-    {
       "id": 525,
       "name": "Farm Credit Foundation for Agricultural Advancement Scholarship",
       "organization": "Farm Credit Foundation for Agricultural Advancement (Horizon Farm Credit)",
@@ -17385,40 +16188,6 @@
       ]
     },
     {
-      "id": 544,
-      "name": "Texas PTA High School Senior Scholarship",
-      "organization": "Texas PTA",
-      "amount": 1000,
-      "amountLabel": "$1,000",
-      "deadline": "2026-11-15",
-      "description": "Awards $1,000 to graduating Texas high school seniors enrolling full time in college or a technical institute. Applicant and campus must be current members of an Active-status Local PTA/PTSA.",
-      "url": "https://www.txpta.org/scholarships",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Texas"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "state",
-        "deadline-approx"
-      ]
-    },
-    {
       "id": 546,
       "name": "Texas Exes Scholarships (UT Austin)",
       "organization": "Texas Exes (UT Austin Alumni Association)",
@@ -17450,43 +16219,6 @@
       "tags": [
         "state",
         "renewable",
-        "deadline-approx"
-      ]
-    },
-    {
-      "id": 547,
-      "name": "Texas Restaurant Foundation W. Price Jr. Memorial Scholarship",
-      "organization": "Texas Restaurant Association Education Foundation",
-      "amount": 1000,
-      "amountLabel": "$1,000",
-      "deadline": "2027-04-15",
-      "description": "Awards $1,000 scholarships to students graduating from Texas high school hospitality and culinary programs who plan to continue in the food service or hospitality industry.",
-      "url": "https://txrestaurant.org/TRF/TRF/Workforce-Development/Scholarships-and-Grants.aspx",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Texas"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "arts",
-          "business"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "state",
         "deadline-approx"
       ]
     },
@@ -17950,40 +16682,6 @@
       "renewable": true,
       "tags": [
         "identity"
-      ]
-    },
-    {
-      "id": 561,
-      "name": "Jack Kent Cooke Foundation College Scholarship",
-      "organization": "Jack Kent Cooke Foundation",
-      "amount": 55000,
-      "amountLabel": "Up to $55,000/year",
-      "deadline": "2026-11-12",
-      "description": "Provides up to $55,000 per year for high-achieving high school seniors with financial need to attend a four-year college. Texas seniors are eligible and regularly named as recipients.",
-      "url": "https://www.jkcf.org/our-scholarships/college-scholarship-program/how-to-apply/",
-      "eligibility": {
-        "gpa_min": 3.5,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Texas"
-        ],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "need",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "renewable",
-        "high-value"
       ]
     },
     {
@@ -19062,43 +17760,6 @@
       ]
     },
     {
-      "id": 592,
-      "name": "Georgia Dental Hygienists' Association Scholarship",
-      "organization": "Community Foundation of South Georgia",
-      "amount": 2500,
-      "amountLabel": "Varies",
-      "deadline": "2026-12-01",
-      "description": "Award for dental hygiene students or registered dental hygienists enrolled in an accredited Georgia program with at least a 3.0 GPA who intend to practice in Georgia for at least two years.",
-      "url": "https://cfsga.net/our-scholarships/",
-      "eligibility": {
-        "gpa_min": 3,
-        "grade_levels": [
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior"
-        ],
-        "states": [
-          "Georgia"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "local",
-        "deadline-approx"
-      ]
-    },
-    {
       "id": 593,
       "name": "Geraldine Grant Memorial Scholarship",
       "organization": "Community Foundation of South Georgia",
@@ -19888,43 +18549,6 @@
       "renewable": false,
       "tags": [
         "state",
-        "deadline-approx"
-      ]
-    },
-    {
-      "id": 615,
-      "name": "Chicago Urban League Scholarship Program",
-      "organization": "Chicago Urban League",
-      "amount": 5000,
-      "amountLabel": "$1,000 to $10,000",
-      "deadline": "2026-12-01",
-      "description": "Scholarships for recent high school seniors and returning students up to age 21 continuing their postsecondary education, with a focus on opening opportunity for African American students. Awards range from $1,000 to $10,000.",
-      "url": "https://chiul.org/scholarships/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior"
-        ],
-        "states": [
-          "Illinois"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "local",
         "deadline-approx"
       ]
     },
@@ -21338,40 +19962,6 @@
       ]
     },
     {
-      "id": 657,
-      "name": "Darooge Family Scholarship for Construction Trades",
-      "organization": "Darooge Family Scholarship (via Access Scholarships)",
-      "amount": 2500,
-      "amountLabel": "Varies",
-      "deadline": "2027-03-01",
-      "description": "Scholarship for high school seniors in Kent County with financial need who plan to pursue an undergraduate degree in a construction-related field in Michigan.",
-      "url": "https://accessscholarships.com/scholarship/darooge-family-scholarship-for-construction-trades",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Michigan"
-        ],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "local",
-        "trades"
-      ]
-    },
-    {
       "id": 658,
       "name": "Thelma Orr Memorial Scholarship",
       "organization": "Thelma Orr Memorial Scholarship (via Access Scholarships)",
@@ -22480,39 +21070,6 @@
       ]
     },
     {
-      "id": 700,
-      "name": "Robertson Scholars Leadership Program",
-      "organization": "Robertson Scholars Leadership Program (Duke and UNC-Chapel Hill)",
-      "amount": 240000,
-      "amountLabel": "Full ride at Duke and UNC-Chapel Hill",
-      "deadline": "2026-11-15",
-      "description": "A full merit scholarship funding undergraduate study across both Duke University and UNC-Chapel Hill, including a semester living at the partner campus and funded summer experiences.",
-      "url": "https://robertsonscholars.org/high-school-students-2/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "North Carolina"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": true,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "state"
-      ]
-    },
-    {
       "id": 701,
       "name": "SECU Foundation People Helping People Scholarship",
       "organization": "State Employees' Credit Union Foundation",
@@ -22613,40 +21170,6 @@
       "renewable": false,
       "tags": [
         "state",
-        "deadline-approx"
-      ]
-    },
-    {
-      "id": 704,
-      "name": "Robert H. Short Scholars Program",
-      "organization": "Cumberland Community Foundation",
-      "amount": 30000,
-      "amountLabel": "Up to $30,000 ($7,500 per year)",
-      "deadline": "2026-11-15",
-      "description": "A last-dollar scholarship for Cumberland County, North Carolina students attending any four-year nonprofit college. Scoring weights academic achievement, community service or work history, and demonstrated financial need equally. Apply in November.",
-      "url": "https://www.cumberlandcf.org/scholarships/robert-h-short-scholars.html",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "North Carolina"
-        ],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": true,
-        "athletics": false
-      },
-      "category": "need",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "local",
         "deadline-approx"
       ]
     },
@@ -23622,78 +22145,6 @@
       ]
     },
     {
-      "id": 732,
-      "name": "NJIT Honors Merit Award",
-      "organization": "New Jersey Institute of Technology",
-      "amount": 2500,
-      "amountLabel": "Up to tuition & fees",
-      "deadline": "2026-12-01",
-      "description": "Automatic-consideration merit scholarship at NJIT of up to tuition and fees for incoming students admitted to the Albert Dorman Honors College with a GPA of 3.2, renewable for four years. Awarded through the admissions application with no separate form.",
-      "url": "https://www.njit.edu/financialaid/merit-based-scholarships",
-      "eligibility": {
-        "gpa_min": 3.2,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "New Jersey"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": true,
-      "renewable": true,
-      "tags": [
-        "state",
-        "university",
-        "stem",
-        "deadline-approx"
-      ]
-    },
-    {
-      "id": 733,
-      "name": "William S. Guttenberg Scholarship",
-      "organization": "New Jersey Institute of Technology",
-      "amount": 2500,
-      "amountLabel": "$2,500",
-      "deadline": "2026-12-01",
-      "description": "NJIT scholarship of 2,500 dollars, renewable for four years, serving physically challenged New Jersey students, Paterson residents, and families affected by the September 11 attacks.",
-      "url": "https://www.njit.edu/financialaid/merit-based-scholarships",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "New Jersey"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "community",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "state",
-        "university",
-        "disability",
-        "deadline-approx"
-      ]
-    },
-    {
       "id": 734,
       "name": "Land Conservancy of New Jersey Scholarship",
       "organization": "The Land Conservancy of New Jersey (via NJIT)",
@@ -23851,113 +22302,6 @@
       ]
     },
     {
-      "id": 738,
-      "name": "Rutgers-Camden Distinguished Achievement Scholarship",
-      "organization": "Rutgers University-Camden",
-      "amount": 7500,
-      "amountLabel": "Up to $7,500/yr ($30,000 total)",
-      "deadline": "2026-12-01",
-      "description": "Top-tier merit scholarship for New Jersey first-year students at Rutgers-Camden of up to 7,500 dollars per year, up to 30,000 dollars over four years, renewable at a 3.0 GPA. Automatic consideration with the admissions application by the priority deadline.",
-      "url": "https://admissions.rutgers.edu/camden-merit-scholarships",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "New Jersey"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": true,
-      "renewable": true,
-      "tags": [
-        "state",
-        "university",
-        "merit",
-        "deadline-approx"
-      ]
-    },
-    {
-      "id": 739,
-      "name": "Rutgers-Camden Meritorious Achievement Scholarship",
-      "organization": "Rutgers University-Camden",
-      "amount": 5000,
-      "amountLabel": "Up to $5,000/yr ($20,000 total)",
-      "deadline": "2026-12-01",
-      "description": "Merit scholarship for New Jersey first-year students at Rutgers-Camden of up to 5,000 dollars per year, up to 20,000 dollars over four years, renewable at a 2.75 GPA. Automatic consideration with the admissions application.",
-      "url": "https://admissions.rutgers.edu/camden-merit-scholarships",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "New Jersey"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": true,
-      "renewable": true,
-      "tags": [
-        "state",
-        "university",
-        "merit",
-        "deadline-approx"
-      ]
-    },
-    {
-      "id": 740,
-      "name": "Rutgers-New Brunswick Merit Scholarships",
-      "organization": "Rutgers University-New Brunswick",
-      "amount": 2500,
-      "amountLabel": "Varies",
-      "deadline": "2026-12-01",
-      "description": "Competitive merit scholarships for incoming first-year and transfer students at Rutgers-New Brunswick, awarded automatically to qualifying applicants who apply by the December 1 priority deadline with all credentials submitted. No separate application required.",
-      "url": "https://admissions.rutgers.edu/new-brunswick-scholarships",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "New Jersey"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": true,
-      "renewable": true,
-      "tags": [
-        "state",
-        "university",
-        "merit"
-      ]
-    },
-    {
       "id": 741,
       "name": "LUPE Latina Leadership Scholarship",
       "organization": "Latinas United for Political Empowerment (LUPE Fund)",
@@ -24041,41 +22385,6 @@
       ]
     },
     {
-      "id": 743,
-      "name": "New Jersey Elks Most Valuable Student Scholarship",
-      "organization": "New Jersey State Elks Association",
-      "amount": 12500,
-      "amountLabel": "$1,000-$12,500/yr",
-      "deadline": "2026-11-12",
-      "description": "Competitive scholarship for high school seniors who are U.S. citizens pursuing a four-year degree, ranging from 1,000 dollars up to 12,500 dollars per year. Applications open August 1 and close November 12, judged on scholarship, financial need, and leadership.",
-      "url": "https://www.elks.org/scholars/scholarships/mvs.cfm",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "New Jersey"
-        ],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "state",
-        "elks",
-        "need-based"
-      ]
-    },
-    {
       "id": 744,
       "name": "New Jersey Elks Special Children's Committee Scholarship",
       "organization": "New Jersey State Elks Association",
@@ -24148,84 +22457,6 @@
         "elks",
         "legacy",
         "deadline-approx"
-      ]
-    },
-    {
-      "id": 747,
-      "name": "Choose Ohio First Scholarship",
-      "organization": "Ohio Department of Higher Education",
-      "amount": 2500,
-      "amountLabel": "Varies by institution",
-      "deadline": "2027-02-01",
-      "description": "Statewide scholarship for Ohio residents pursuing a certificate or degree in an eligible STEM discipline at a participating Ohio college or university. Students apply through their institution, which sets award amounts and deadlines. The award does not need to be repaid.",
-      "url": "https://highered.ohio.gov/initiatives/affordability/choose-ohio-first",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior"
-        ],
-        "states": [
-          "Ohio"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "stem"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "state",
-        "stem",
-        "deadline-approx"
-      ]
-    },
-    {
-      "id": 748,
-      "name": "Ohio War Orphan & Severely Disabled Veterans' Children Scholarship",
-      "organization": "Ohio Department of Higher Education",
-      "amount": 6397,
-      "amountLabel": "77% of public tuition or $6,397/year private",
-      "deadline": "2027-05-15",
-      "description": "Tuition assistance for children of deceased or severely disabled Ohio veterans who served during a period of declared war or conflict. Applicants must be Ohio residents ages 16 to 24 enrolled full-time for an associate or bachelor's degree at an eligible Ohio institution. Applications must be received or postmarked by May 15.",
-      "url": "https://highered.ohio.gov/educators/financial-aid/sgs/wos",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior"
-        ],
-        "states": [
-          "Ohio"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": true,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": true,
-      "renewable": true,
-      "tags": [
-        "state",
-        "military"
       ]
     },
     {
@@ -28796,43 +27027,6 @@
       ]
     },
     {
-      "id": 881,
-      "name": "Baltimore Community Foundation Scholarships",
-      "organization": "Baltimore Community Foundation",
-      "amount": 2500,
-      "amountLabel": "Varies",
-      "deadline": "2027-04-01",
-      "description": "A portfolio of donor established scholarship funds for Baltimore area students, most administered and managed in partnership with the CollegeBound Foundation application portal.",
-      "url": "https://www.bcf.org/scholarships/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior"
-        ],
-        "states": [
-          "Maryland"
-        ],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "need",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "local"
-      ]
-    },
-    {
       "id": 882,
       "name": "Prince George's Community College Foundation Scholarships",
       "organization": "Prince George's Community College",
@@ -32735,171 +30929,6 @@
       ]
     },
     {
-      "id": 1000,
-      "name": "UA Recognition Scholarship",
-      "organization": "The University of Alabama",
-      "amount": 4000,
-      "amountLabel": "$4,000/year",
-      "deadline": "2026-12-04",
-      "description": "Automatic in-state freshman merit award for Alabama residents admitted to The University of Alabama. Awarded to students with a 3.0 to 3.49 GPA and a 25 ACT (or 1200 SAT) or a 3.5+ GPA with a 24 ACT. No separate scholarship application required.",
-      "url": "https://afford.ua.edu/scholarships/in-state-freshman/",
-      "eligibility": {
-        "gpa_min": 3,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Alabama"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": true,
-      "renewable": true,
-      "tags": [
-        "state"
-      ]
-    },
-    {
-      "id": 1001,
-      "name": "UA Crimson Achievement Scholarship",
-      "organization": "The University of Alabama",
-      "amount": 5000,
-      "amountLabel": "$5,000/year",
-      "deadline": "2026-12-04",
-      "description": "Automatic in-state freshman merit award for Alabama residents at The University of Alabama with a 3.0 to 3.49 GPA and a 26 ACT (1230 SAT) or a 3.5+ GPA with a 25 ACT. Awarded automatically to admitted students who meet the criteria by the deadline.",
-      "url": "https://afford.ua.edu/scholarships/in-state-freshman/",
-      "eligibility": {
-        "gpa_min": 3,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Alabama"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": true,
-      "renewable": true,
-      "tags": [
-        "state"
-      ]
-    },
-    {
-      "id": 1002,
-      "name": "UA Legends Scholarship",
-      "organization": "The University of Alabama",
-      "amount": 6000,
-      "amountLabel": "$6,000/year",
-      "deadline": "2026-12-04",
-      "description": "Automatic in-state freshman merit award for Alabama residents at The University of Alabama with a 3.0 to 3.49 GPA and a 27 ACT (1260 SAT) or a 3.5+ GPA with a 26 ACT. No separate application needed beyond admission.",
-      "url": "https://afford.ua.edu/scholarships/in-state-freshman/",
-      "eligibility": {
-        "gpa_min": 3,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Alabama"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": true,
-      "renewable": true,
-      "tags": [
-        "state"
-      ]
-    },
-    {
-      "id": 1003,
-      "name": "UA Capstone Scholarship",
-      "organization": "The University of Alabama",
-      "amount": 7000,
-      "amountLabel": "$7,000/year",
-      "deadline": "2026-12-04",
-      "description": "Automatic in-state freshman merit award for Alabama residents at The University of Alabama with a 3.0 to 3.49 GPA and a 28 ACT (1300 SAT) or a 3.5+ GPA with a 27 ACT.",
-      "url": "https://afford.ua.edu/scholarships/in-state-freshman/",
-      "eligibility": {
-        "gpa_min": 3,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Alabama"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": true,
-      "renewable": true,
-      "tags": [
-        "state"
-      ]
-    },
-    {
-      "id": 1004,
-      "name": "UA Foundation in Excellence Scholarship",
-      "organization": "The University of Alabama",
-      "amount": 9000,
-      "amountLabel": "$9,000/year",
-      "deadline": "2026-12-04",
-      "description": "Top automatic in-state freshman merit award for Alabama residents at The University of Alabama with a 30 to 36 ACT (1360+ SAT) and a 3.0 to 3.49 GPA, or a 29 ACT with a 3.5+ GPA. Higher qualifiers may receive the Presidential (tuition) award.",
-      "url": "https://afford.ua.edu/scholarships/in-state-freshman/",
-      "eligibility": {
-        "gpa_min": 3,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Alabama"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": true,
-      "renewable": true,
-      "tags": [
-        "state"
-      ]
-    },
-    {
       "id": 1005,
       "name": "UAB Presidential Scholarship (In-State)",
       "organization": "University of Alabama at Birmingham",
@@ -32976,39 +31005,6 @@
       "url": "https://www.uab.edu/admissions/cost/scholarships/in-state-students",
       "eligibility": {
         "gpa_min": 3,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Alabama"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": true,
-      "renewable": true,
-      "tags": [
-        "state"
-      ]
-    },
-    {
-      "id": 1008,
-      "name": "Auburn University Competitive Merit Scholarship (In-State)",
-      "organization": "Auburn University",
-      "amount": 2500,
-      "amountLabel": "Varies (competitive)",
-      "deadline": "2026-12-01",
-      "description": "Competitive merit scholarships for Alabama resident freshmen admitted through Early Action. Students with a complete admission file by December 1 who are admitted by early February are automatically considered based on high school GPA and test scores, with no separate application.",
-      "url": "https://auburn.edu/scholarship/undergraduate/firstyearstudents.php",
-      "eligibility": {
-        "gpa_min": null,
         "grade_levels": [
           "high_school_senior"
         ],
@@ -33359,39 +31355,6 @@
       ]
     },
     {
-      "id": 1019,
-      "name": "J.L. Bedsole Scholars Program",
-      "organization": "J.L. Bedsole Foundation",
-      "amount": 2500,
-      "amountLabel": "Varies (multi-year, up to full)",
-      "deadline": "2026-11-30",
-      "description": "Renewable scholarship for high school seniors in Mobile, Baldwin, Washington, Clarke and Monroe counties in southwest Alabama. Requires a minimum 2.5 unweighted GPA through junior year and a minimum 21 ACT. Two phase application with a November Phase I deadline.",
-      "url": "https://www.jlbedsolefoundation.org/scholars-program",
-      "eligibility": {
-        "gpa_min": 2.5,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Alabama"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "local"
-      ]
-    },
-    {
       "id": 1020,
       "name": "APF Community Scholarship",
       "organization": "Alabama Power Foundation",
@@ -33490,47 +31453,6 @@
         "military": false,
         "gender": null,
         "majors": [
-          "stem"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "state",
-        "deadline-approx"
-      ]
-    },
-    {
-      "id": 1023,
-      "name": "AGC of Alabama Education Foundation Scholarships",
-      "organization": "Associated General Contractors of Alabama",
-      "amount": 2500,
-      "amountLabel": "Varies",
-      "deadline": "2026-11-30",
-      "description": "Scholarships for Alabama students pursuing construction management, civil engineering, building science and skilled construction trades. Supports the pipeline of future commercial construction professionals in the state.",
-      "url": "https://alagc.org/about/scholarships",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior"
-        ],
-        "states": [
-          "Alabama"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "business",
-          "engineering",
           "stem"
         ],
         "community_service": false,
@@ -34456,41 +32378,6 @@
       "renewable": true,
       "tags": [
         "local",
-        "need",
-        "first_gen"
-      ]
-    },
-    {
-      "id": 1053,
-      "name": "Greenhouse Scholars Program",
-      "organization": "Greenhouse Scholars",
-      "amount": 5000,
-      "amountLabel": "Up to $5,000/year",
-      "deadline": "2026-11-12",
-      "description": "Boulder-based whole-person college program for high-performing students from low-income communities. Requires a 3.5 GPA and household income no greater than $80,000, plus leadership and community commitment. Provides tuition awards, mentorship and professional networking.",
-      "url": "https://apply.greenhousescholars.com/",
-      "eligibility": {
-        "gpa_min": 3.5,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Colorado"
-        ],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": true,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": true,
-        "athletics": false
-      },
-      "category": "need",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "state",
         "need",
         "first_gen"
       ]
@@ -35441,40 +33328,6 @@
         "athletics": false
       },
       "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "state",
-        "deadline-approx"
-      ]
-    },
-    {
-      "id": 1080,
-      "name": "Minnesota Elks Association Scholarship",
-      "organization": "Minnesota Elks Association",
-      "amount": 1000,
-      "amountLabel": "Varies by lodge",
-      "deadline": "2026-12-05",
-      "description": "Scholarships administered through local Minnesota Elks lodges for graduating high school seniors, in addition to the national Elks Most Valuable Student program. Applications go to the local lodge.",
-      "url": "https://www.mnelks.org/scholarships.html",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Minnesota"
-        ],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": true,
-        "athletics": false
-      },
-      "category": "community",
       "noEssay": false,
       "renewable": false,
       "tags": [
@@ -36871,43 +34724,6 @@
       ]
     },
     {
-      "id": 1120,
-      "name": "AGC of Missouri Education Foundation Scholarship",
-      "organization": "Associated General Contractors of Missouri Education Foundation",
-      "amount": 2500,
-      "amountLabel": "Varies",
-      "deadline": "2026-12-31",
-      "description": "Supports students pursuing a construction or construction-related field who attend or plan to attend a registered apprenticeship or certified program. Requires official transcripts and two letters of recommendation submitted through the foundation's application platform.",
-      "url": "https://www.agcmo.org/WCM/wcm/nav_items/education/scholarship_opportunities.aspx",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore"
-        ],
-        "states": [
-          "Missouri"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "business"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "state"
-      ]
-    },
-    {
       "id": 1121,
       "name": "Missouri REALTORS Scholarship",
       "organization": "Missouri REALTORS",
@@ -36943,41 +34759,6 @@
       "tags": [
         "state",
         "deadline-approx"
-      ]
-    },
-    {
-      "id": 1122,
-      "name": "Mizzou Freshman Merit Scholarships",
-      "organization": "University of Missouri-Columbia",
-      "amount": 5000,
-      "amountLabel": "$3,500 to $11,000/year",
-      "deadline": "2026-12-01",
-      "description": "Automatic merit awards for incoming Missouri resident freshmen based on the Mizzou core GPA and curriculum rigor. Tiers include the Excellence Award at $3,500, the Curators Scholars Award at $5,000, the Chancellor's Award at $7,200, and the Mizzou Scholars Award at $11,000 a year, renewable for four years.",
-      "url": "https://admissions.missouri.edu/costs-aid/scholarships/freshman-scholarships/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Missouri"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": true,
-      "renewable": true,
-      "tags": [
-        "local",
-        "renewable",
-        "high-value"
       ]
     },
     {
@@ -37479,41 +35260,6 @@
       "tags": [
         "state",
         "deadline-approx"
-      ]
-    },
-    {
-      "id": 1137,
-      "name": "South Carolina Teaching Fellows Program",
-      "organization": "South Carolina Center for Educator Recruitment, Retention, and Advancement (CERRA)",
-      "amount": 6000,
-      "amountLabel": "Up to $6,000/yr (up to $24,000 total)",
-      "deadline": "2026-12-01",
-      "description": "Fellowship for South Carolina high school seniors who plan to become teachers, selecting up to 230 students each year based on academics, community service and commitment to teaching. Fellows attend a partner SC college and complete an enrichment program.",
-      "url": "https://southcarolina.teach.org/south-carolina-teaching-fellows",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "South Carolina"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "education"
-        ],
-        "community_service": true,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "state"
       ]
     },
     {
@@ -38505,40 +36251,6 @@
       ]
     },
     {
-      "id": 1166,
-      "name": "Sunshine Opportunity Scholarship",
-      "organization": "Godbold Foundation",
-      "amount": 6250,
-      "amountLabel": "$6,250/yr (up to $25,000 over four years)",
-      "deadline": "2026-11-15",
-      "description": "Award for high school seniors from Florence and Marion, South Carolina who have a 3.0 or higher GPA, financial need and a history of overcoming obstacles.",
-      "url": "https://scholarships360.org/scholarships/search/sunshine-opportunity-scholarship/",
-      "eligibility": {
-        "gpa_min": 3,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "South Carolina"
-        ],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "need",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "local",
-        "deadline-approx"
-      ]
-    },
-    {
       "id": 1167,
       "name": "Horatio Alger South Carolina Scholarship",
       "organization": "Horatio Alger Association",
@@ -38569,40 +36281,6 @@
       "renewable": false,
       "tags": [
         "state"
-      ]
-    },
-    {
-      "id": 1168,
-      "name": "Stamps Scholars Award (University of South Carolina)",
-      "organization": "University of South Carolina / Stamps Scholars",
-      "amount": 30000,
-      "amountLabel": "$20,000 to $30,000",
-      "deadline": "2026-12-01",
-      "description": "Prestigious merit award for incoming University of South Carolina undergraduates, covering enrichment funding on top of other aid for academically exceptional students.",
-      "url": "https://scholaroo.nationaltoday.com/scholarship/stamps-scholar-award/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "South Carolina"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "state",
-        "deadline-approx"
       ]
     },
     {
@@ -38927,74 +36605,6 @@
       "tags": [
         "state",
         "need"
-      ]
-    },
-    {
-      "id": 1178,
-      "name": "Herb Kohl Excellence Scholarship",
-      "organization": "Herb Kohl Educational Foundation",
-      "amount": 10000,
-      "amountLabel": "$10,000 one time",
-      "deadline": "2026-11-13",
-      "description": "Recognizes Wisconsin high school seniors for leadership, citizenship, school and community involvement, and academic achievement. The foundation awards 100 scholarships each year to students in public, private, and homeschool settings who plan to attend a two or four year college. Students apply through the SmartSimple platform.",
-      "url": "https://www.kohleducation.org/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Wisconsin"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": true,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "state",
-        "merit"
-      ]
-    },
-    {
-      "id": 1179,
-      "name": "Herb Kohl Student Initiative Scholarship",
-      "organization": "Herb Kohl Educational Foundation",
-      "amount": 10000,
-      "amountLabel": "$10,000 one time",
-      "deadline": "2026-11-13",
-      "description": "Honors Wisconsin high school students who have demonstrated strong promise despite facing significant obstacles or personal adversity. Selection weighs perseverance, leadership, and the ability to overcome challenges rather than grade point average alone. Students apply through the same foundation platform as the Excellence award.",
-      "url": "https://www.kohleducation.org/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Wisconsin"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": true,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "state",
-        "merit"
       ]
     },
     {
@@ -42587,148 +40197,6 @@
       ]
     },
     {
-      "id": 1284,
-      "name": "University of Kentucky Provost Scholarship",
-      "organization": "University of Kentucky",
-      "amount": 5000,
-      "amountLabel": "$2,500 or $5,000 per year (tiered by GPA and test scores)",
-      "deadline": "2026-12-01",
-      "description": "An automatic merit award for admitted University of Kentucky freshmen, including Kentucky residents. Students with a 3.30 GPA and 26 ACT or 1230 SAT earn $2,500 per year, and those with a 3.30 GPA and 28 ACT or 1300 SAT earn $5,000 per year, with test-optional GPA paths available. Renewal requires full-time enrollment and a 3.0 cumulative GPA.",
-      "url": "https://studentsuccess.uky.edu/financial-aid-and-scholarships/academic-scholarships/incoming-freshmen-scholarships",
-      "eligibility": {
-        "gpa_min": 3.3,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Kentucky"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": true,
-      "renewable": true,
-      "tags": [
-        "local",
-        "renewable",
-        "deadline-approx"
-      ]
-    },
-    {
-      "id": 1285,
-      "name": "University of Kentucky Presidential Scholarship",
-      "organization": "University of Kentucky",
-      "amount": 12000,
-      "amountLabel": "Full in-state tuition",
-      "deadline": "2026-12-01",
-      "description": "A competitive award for high-achieving admitted University of Kentucky freshmen covering full in-state tuition. Traditional eligibility is a 3.50 GPA with a 31 ACT or 1390 SAT, with a 4.00 GPA test-optional path. Applicants must complete the competitive scholarship section of the admission application.",
-      "url": "https://studentsuccess.uky.edu/financial-aid-and-scholarships/academic-scholarships/incoming-freshmen-scholarships",
-      "eligibility": {
-        "gpa_min": 3.5,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Kentucky"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "local",
-        "high-value",
-        "renewable",
-        "deadline-approx"
-      ]
-    },
-    {
-      "id": 1286,
-      "name": "University of Kentucky Otis A. Singletary Scholarship",
-      "organization": "University of Kentucky",
-      "amount": 22000,
-      "amountLabel": "Full in-state tuition plus $10,000 per year housing stipend",
-      "deadline": "2026-12-01",
-      "description": "The top competitive merit award for admitted University of Kentucky freshmen, covering full in-state tuition plus a $10,000 per year housing stipend for the first two years on campus. Traditional eligibility is a 3.80 GPA with a 33 ACT or 1450 SAT, with a 4.00 GPA test-optional path. Recipients must maintain a 3.40 cumulative GPA.",
-      "url": "https://studentsuccess.uky.edu/financial-aid-and-scholarships/academic-scholarships/incoming-freshmen-scholarships",
-      "eligibility": {
-        "gpa_min": 3.8,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Kentucky"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "local",
-        "high-value",
-        "renewable",
-        "deadline-approx"
-      ]
-    },
-    {
-      "id": 1287,
-      "name": "University of Louisville Trustees' Scholarship",
-      "organization": "University of Louisville",
-      "amount": 5000,
-      "amountLabel": "Amount varies by GPA and test scores",
-      "deadline": "2026-12-01",
-      "description": "A merit scholarship for first-time freshmen entering the University of Louisville who reside in Kentucky and eligible Southern Indiana counties. Awards are based on a combination of GPA and test scores. Students are considered by completing the admission application and required materials by the December scholarship deadline.",
-      "url": "https://louisville.edu/cost-aid/undergraduate-scholarships-aid/kentucky-southern-indiana-scholarships-aid",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Kentucky"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": true,
-      "renewable": true,
-      "tags": [
-        "local",
-        "renewable",
-        "deadline-approx"
-      ]
-    },
-    {
       "id": 1288,
       "name": "University of Louisville Cardinal Commitment Grant",
       "organization": "University of Louisville",
@@ -43822,39 +41290,6 @@
       ]
     },
     {
-      "id": 1319,
-      "name": "OCCF Community Foundation Scholars",
-      "organization": "Oklahoma City Community Foundation",
-      "amount": 2500,
-      "amountLabel": "Varies",
-      "deadline": "2026-12-03",
-      "description": "Scholarship for graduating seniors from participating high schools in the Central Oklahoma Guidance Counselor Network. Part of the largest independent scholarship provider in Oklahoma, which awards more than 5 million to over 1000 students statewide each year. One application opens access to many funds.",
-      "url": "https://occf.org/scholarships/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Oklahoma"
-        ],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "need",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "local"
-      ]
-    },
-    {
       "id": 1320,
       "name": "Oklahoma City Community Foundation Scholarships (General)",
       "organization": "Oklahoma City Community Foundation",
@@ -44070,46 +41505,6 @@
       "category": "identity",
       "noEssay": false,
       "renewable": false,
-      "tags": [
-        "state",
-        "tribal"
-      ]
-    },
-    {
-      "id": 1326,
-      "name": "Cherokee Nation Undergraduate Scholarship Program",
-      "organization": "Cherokee Nation",
-      "amount": 2500,
-      "amountLabel": "Varies",
-      "deadline": "2027-01-15",
-      "description": "Scholarship program from the Cherokee Nation College Resource Center for enrolled Cherokee Nation citizens pursuing undergraduate degrees. Applications are submitted through the Gadugi portal. The program supports tuition and college costs and requires enrollment verification each term.",
-      "url": "https://www.cherokee.org/all-services/education-services/college-resources/higher-education/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior"
-        ],
-        "states": [
-          "Oklahoma"
-        ],
-        "ethnicity": [
-          "native_american"
-        ],
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": true,
       "tags": [
         "state",
         "tribal"
@@ -45318,43 +42713,6 @@
       ]
     },
     {
-      "id": 1361,
-      "name": "Salem-Keizer NAACP High School Scholarship",
-      "organization": "Salem-Keizer NAACP Branch 1166",
-      "amount": 2500,
-      "amountLabel": "Varies",
-      "deadline": "2027-03-01",
-      "description": "Scholarship for Black high school students in the Salem-Keizer area attending a four-year college or university, with a minimum 2.5 GPA. Awarded by the local NAACP branch.",
-      "url": "https://www.sknaacp1166.org/events/high-school-scholarship-deadline",
-      "eligibility": {
-        "gpa_min": 2.5,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Oregon"
-        ],
-        "ethnicity": [
-          "african_american"
-        ],
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "local",
-        "identity",
-        "black"
-      ]
-    },
-    {
       "id": 1362,
       "name": "Pride Foundation Scholarship",
       "organization": "Pride Foundation",
@@ -46349,106 +43707,6 @@
       ]
     },
     {
-      "id": 1389,
-      "name": "For Utah Scholarship",
-      "organization": "University of Utah",
-      "amount": 2500,
-      "amountLabel": "Full tuition and fees (grant + scholarship)",
-      "deadline": "2026-12-01",
-      "description": "Covers four years of tuition and fees for Pell-eligible Utah residents at the University of Utah. Requires the University of Utah application by December 1 and the FAFSA by February 1, with continued Pell eligibility and a 3.0 GPA to renew.",
-      "url": "https://admissions.utah.edu/financial-aid-scholarships/scholarships/for-utah/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Utah"
-        ],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "need",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "local"
-      ]
-    },
-    {
-      "id": 1390,
-      "name": "Utah Promise Scholarship",
-      "organization": "University of Utah",
-      "amount": 2500,
-      "amountLabel": "Full tuition and mandatory fees",
-      "deadline": "2026-12-01",
-      "description": "Beginning Fall 2026, guarantees full tuition and mandatory fees for first-time, first-year Utah residents whose family household income and assets are each under $100,000. Requires a 3.5 unweighted GPA, admission by December 1, and the FAFSA by February 1.",
-      "url": "https://admissions.utah.edu/financial-aid-scholarships/scholarships/utah-promise/",
-      "eligibility": {
-        "gpa_min": 3.5,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Utah"
-        ],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "need",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "local"
-      ]
-    },
-    {
-      "id": 1391,
-      "name": "Larry H. and Gail Miller Enrichment Scholarship",
-      "organization": "University of Utah / Larry H. and Gail Miller Family Foundation",
-      "amount": 2500,
-      "amountLabel": "Full tuition, fees, room, board, and books",
-      "deadline": "2026-12-01",
-      "description": "Full-support scholarship for University of Utah students whose racial or ethnic background is underrepresented in Utah higher education or who are first-generation college students. Covers tuition, fees, on-campus room and board, and a textbook allowance.",
-      "url": "https://studentaffairs.utah.edu/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Utah"
-        ],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": true,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "local"
-      ],
-      "verifiedAt": "2026-09-02"
-    },
-    {
       "id": 1392,
       "name": "Dream Weber Scholarship",
       "organization": "Weber State University",
@@ -46586,84 +43844,6 @@
       "renewable": false,
       "tags": [
         "local"
-      ]
-    },
-    {
-      "id": 1396,
-      "name": "Geneva Rock Scholarship Essay Contest",
-      "organization": "Geneva Rock Products",
-      "amount": 2000,
-      "amountLabel": "$2,000 (awarded twice yearly)",
-      "deadline": "2026-11-15",
-      "description": "Awards $2,000 twice a year to students enrolled or soon enrolling at an accredited Utah university, college, trade, or vocational school pursuing a construction-related career such as construction management, civil engineering, welding, diesel tech, or heavy equipment operation. Requires essay responses and a work photo.",
-      "url": "https://genevarock.com/company/scholarship/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior"
-        ],
-        "states": [
-          "Utah"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "business",
-          "engineering"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "local"
-      ]
-    },
-    {
-      "id": 1398,
-      "name": "Utah Somos Foundation Scholarship",
-      "organization": "Utah Somos Foundation",
-      "amount": 2500,
-      "amountLabel": "Varies",
-      "deadline": "2026-12-01",
-      "description": "Supports Latino and Hispanic high school seniors and undergraduates who live and study in Utah, demonstrate financial need, and show community involvement and leadership. Applies to two- or four-year colleges, certificate, or trade programs in Utah.",
-      "url": "https://www.somosfoundation.org/scholarship",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior"
-        ],
-        "states": [
-          "Utah"
-        ],
-        "ethnicity": [
-          "hispanic"
-        ],
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": true,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "local",
-        "deadline-approx"
       ]
     },
     {
@@ -46992,39 +44172,6 @@
       "tags": [
         "local",
         "deadline-approx"
-      ]
-    },
-    {
-      "id": 1409,
-      "name": "President's Scholarship (Resident)",
-      "organization": "University of Utah",
-      "amount": 2500,
-      "amountLabel": "Partial to full tuition (merit tiers)",
-      "deadline": "2026-12-01",
-      "description": "Automatic merit scholarship for high-achieving Utah-resident freshmen admitted to the University of Utah, awarded based on GPA and test scores. Requires admission by the December 1 priority deadline.",
-      "url": "https://financialaid.utah.edu/types-of-aid/scholarships/freshman/",
-      "eligibility": {
-        "gpa_min": 3.5,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Utah"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": true,
-      "renewable": true,
-      "tags": [
-        "local"
       ]
     },
     {
@@ -48318,40 +45465,6 @@
       ]
     },
     {
-      "id": 1453,
-      "name": "KU Kansas Resident Freshman Merit Scholarships",
-      "organization": "University of Kansas",
-      "amount": 20000,
-      "amountLabel": "$4,000–$20,000 over four years",
-      "deadline": "2026-12-01",
-      "description": "Automatic GPA-based awards for incoming Kansas resident freshmen, from the Jayhawk award (3.25 GPA, $4,000) up to the Chancellor award (3.95+ GPA, $20,000). Apply for admission with a transcript by December 1.",
-      "url": "https://admissions.ku.edu/afford/scholarships",
-      "eligibility": {
-        "gpa_min": 3.25,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Kansas"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": true,
-      "renewable": true,
-      "tags": [
-        "state",
-        "merit"
-      ]
-    },
-    {
       "id": 1455,
       "name": "Kansas Hispanic Scholarship Program",
       "organization": "Kansas Hispanic Education & Development Foundation (KHEDF)",
@@ -49145,142 +46258,6 @@
         "state",
         "foster_care",
         "deadline-approx"
-      ]
-    },
-    {
-      "id": 1477,
-      "name": "Freshman Mississippi Resident Academic Scholarship Package",
-      "organization": "Mississippi State University",
-      "amount": 3000,
-      "amountLabel": "$1,000 to $10,500 per year by GPA and ACT",
-      "deadline": "2026-12-01",
-      "description": "Automatic award for admitted Mississippi resident freshmen based on ninth through eleventh grade GPA and ACT score. Requires a 3.0 GPA and a 21 ACT to qualify, with larger awards at higher scores. Renewable for four years.",
-      "url": "https://www.admissions.msstate.edu/scholarships/details/freshman-mississippi-resident-academic-scholarship-package",
-      "eligibility": {
-        "gpa_min": 3,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Mississippi"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": true,
-      "renewable": true,
-      "tags": [
-        "state",
-        "deadline_approx"
-      ]
-    },
-    {
-      "id": 1478,
-      "name": "Academic Merit Scholarship (Mississippi Residents)",
-      "organization": "University of Mississippi",
-      "amount": 3000,
-      "amountLabel": "$1,000 to $10,278 per year by ACT",
-      "deadline": "2026-12-01",
-      "description": "Automatic merit award for admitted Mississippi resident freshmen at Ole Miss. Requires a 3.0 high school GPA and a 23 ACT, with award size rising by ACT score. Superscores are accepted and the award is renewable.",
-      "url": "https://olemiss.edu/finaid/types-of-aid/scholarships/mississippi-residents/entering-freshman/awards-automatic-consideration/",
-      "eligibility": {
-        "gpa_min": 3,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Mississippi"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": true,
-      "renewable": true,
-      "tags": [
-        "state",
-        "deadline_approx"
-      ]
-    },
-    {
-      "id": 1479,
-      "name": "Mississippi Star Student Scholarship",
-      "organization": "University of Mississippi",
-      "amount": 8000,
-      "amountLabel": "$8,000 total",
-      "deadline": "2026-12-01",
-      "description": "Award at Ole Miss recognizing Mississippi students named a STAR Student by their high school for top academic and test performance. Stacks with the automatic merit award for entering resident freshmen.",
-      "url": "https://olemiss.edu/finaid/types-of-aid/scholarships/mississippi-residents/entering-freshman/awards-automatic-consideration/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Mississippi"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": true,
-      "renewable": false,
-      "tags": [
-        "state",
-        "deadline_approx"
-      ]
-    },
-    {
-      "id": 1480,
-      "name": "Valedictorian and Salutatorian Scholarship",
-      "organization": "University of Mississippi",
-      "amount": 8000,
-      "amountLabel": "$8,000 total",
-      "deadline": "2026-12-01",
-      "description": "Award at Ole Miss for Mississippi high school valedictorians and salutatorians. Requires official confirmation of class rank and stacks with other entering freshman merit awards.",
-      "url": "https://olemiss.edu/finaid/types-of-aid/scholarships/mississippi-residents/entering-freshman/awards-automatic-consideration/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Mississippi"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": true,
-      "renewable": false,
-      "tags": [
-        "state",
-        "deadline_approx"
       ]
     },
     {
@@ -53096,45 +50073,6 @@
       ]
     },
     {
-      "id": 1595,
-      "name": "Hawaii Community Foundation Common Scholarship",
-      "organization": "Hawaii Community Foundation",
-      "amount": 2500,
-      "amountLabel": "Varies (over $4M across 200+ funds)",
-      "deadline": "2027-02-26",
-      "description": "A single online application that considers applicants for more than 200 scholarship funds administered by the Hawaii Community Foundation. Open to Hawaii residents pursuing degrees or career and technical education at colleges, universities, and community colleges. Most funds weigh financial need.",
-      "url": "https://www.hawaiicommunityfoundation.org/students",
-      "eligibility": {
-        "gpa_min": 2.7,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior"
-        ],
-        "states": [
-          "Hawaii"
-        ],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "need",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "state",
-        "need",
-        "deadline-approx"
-      ]
-    },
-    {
       "id": 1596,
       "name": "Na Hookama a Pauahi Scholarship",
       "organization": "Kamehameha Schools",
@@ -53172,44 +50110,6 @@
         "identity",
         "need",
         "deadline-approx"
-      ]
-    },
-    {
-      "id": 1597,
-      "name": "Ke Alii Pauahi Foundation Postsecondary Scholarships",
-      "organization": "Ke Alii Pauahi Foundation",
-      "amount": 2500,
-      "amountLabel": "Varies (multiple named funds)",
-      "deadline": "2026-12-01",
-      "description": "The scholarship arm of Kamehameha Schools awarding postsecondary scholarships from many donor funds. Policy gives preference to applicants of Hawaiian ancestry to the extent permitted by law. One application covers multiple funds.",
-      "url": "https://pauahi.org/scholarships/",
-      "eligibility": {
-        "gpa_min": 2.5,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior"
-        ],
-        "states": [
-          "Hawaii"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "state",
-        "identity"
       ]
     },
     {
@@ -54678,42 +51578,6 @@
         "local"
       ],
       "deadline_approx": true
-    },
-    {
-      "id": 1639,
-      "name": "Idaho FFA Foundation Scholarship",
-      "organization": "Idaho FFA Foundation",
-      "amount": 1000,
-      "amountLabel": "$1,000 to $2,000",
-      "deadline": "2026-12-06",
-      "description": "Single online application covering many donor funds for Idaho high school seniors planning to attend an Idaho or Eastern Oregon college or trade school. Dozens of awards from $1,000 to $2,000 across agriculture and other fields.",
-      "url": "https://www.growidahoffa.org/scholarships/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Idaho"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "stem"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "state",
-        "local"
-      ]
     },
     {
       "id": 1640,
@@ -56906,45 +53770,6 @@
       ]
     },
     {
-      "id": 1701,
-      "name": "New Hampshire Society of Certified Public Accountants Scholarship Fund",
-      "organization": "New Hampshire Society of Certified Public Accountants (NHSCPA)",
-      "amount": 2500,
-      "amountLabel": "$2,500",
-      "deadline": "2026-11-30",
-      "description": "For U.S. citizens who are legal New Hampshire residents or studying at a New Hampshire college, majoring in accounting or business and entering junior or senior year, or pursuing a master's in accounting or business, or completing the extra 30 hours needed for New Hampshire CPA licensure. Applicants must have completed upper-level accounting coursework and be recommended by faculty.",
-      "url": "https://nhscpa.org/scholarship-introduction/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [
-          "New Hampshire"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "business"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "state",
-        "field-specific",
-        "accounting"
-      ]
-    },
-    {
       "id": 1702,
       "name": "Yarnold Scholarship",
       "organization": "NHTI, Concord's Community College",
@@ -57746,45 +54571,6 @@
       ]
     },
     {
-      "id": 1725,
-      "name": "Bridge of Hope Scholarship",
-      "organization": "The Greater Kanawha Valley Foundation",
-      "amount": 2500,
-      "amountLabel": "Varies",
-      "deadline": "2027-05-15",
-      "description": "Scholarship supporting West Virginia individuals in recovery from a substance use disorder who want to pursue postsecondary or vocational education. Applications are typically open from March 1 through May 15 each year.",
-      "url": "https://tgkvf.org/special-initiatives/bridge-hope-scholarship/",
-      "eligibility": {
-        "gpa_min": 2,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior"
-        ],
-        "states": [
-          "West Virginia"
-        ],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "community",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "local",
-        "need",
-        "deadline-approx"
-      ]
-    },
-    {
       "id": 1726,
       "name": "Beckley Area Foundation Scholarships",
       "organization": "Beckley Area Foundation",
@@ -58174,41 +54960,6 @@
       ]
     },
     {
-      "id": 1737,
-      "name": "Society of Yeager Scholars",
-      "organization": "Marshall University",
-      "amount": 2500,
-      "amountLabel": "Full cost of attendance plus stipend and study abroad",
-      "deadline": "2026-12-01",
-      "description": "Highest academic scholarship at Marshall University, named for Chuck Yeager. Scholars receive tuition, standard fees, housing, food, a stipend, a book allowance, a computer, a summer study program at Oxford, and study abroad funds. Highly competitive with a strong academic record required.",
-      "url": "https://www.marshall.edu/yeager/",
-      "eligibility": {
-        "gpa_min": 3.5,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "West Virginia"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": true,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "state",
-        "merit",
-        "deadline-approx"
-      ]
-    },
-    {
       "id": 1738,
       "name": "Marshall Achievement Tuition Waiver Grant",
       "organization": "Marshall University",
@@ -58494,84 +55245,6 @@
       ]
     },
     {
-      "id": 1746,
-      "name": "Doyon Foundation Basic Scholarship",
-      "organization": "Doyon Foundation",
-      "amount": 2400,
-      "amountLabel": "$1,600 part-time / $2,400 full-time",
-      "deadline": "2026-11-15",
-      "description": "General scholarship for Doyon, Limited shareholders and descendants of original enrollees who are Alaska Native. Full-time students receive up to $2,400 and part-time students $1,600 per cycle for degree or vocational programs. Spring cycle deadline is November 15.",
-      "url": "https://doyonfoundation.com/scholarships/",
-      "eligibility": {
-        "gpa_min": 2,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [
-          "Alaska"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "local",
-        "alaska-native"
-      ]
-    },
-    {
-      "id": 1747,
-      "name": "Arctic Education Foundation Higher Education Scholarship",
-      "organization": "Arctic Education Foundation (Arctic Slope Regional Corporation)",
-      "amount": 2500,
-      "amountLabel": "Varies",
-      "deadline": "2026-12-01",
-      "description": "For Arctic Slope Regional Corporation shareholders and descendants who are Alaska Native, pursuing higher education. Awarded four times a year with deadlines May 1, Aug 1, Dec 1, and March 1; amounts vary by program and enrollment.",
-      "url": "https://arcticed.com/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [
-          "Alaska"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "local",
-        "alaska-native"
-      ]
-    },
-    {
       "id": 1748,
       "name": "BBNC Higher Education Scholarship",
       "organization": "Bristol Bay Native Corporation Educational Foundation",
@@ -58619,45 +55292,6 @@
       "deadline": "2027-01-10",
       "description": "For NANA Regional Corporation shareholders and card descendants who are Alaska Native. Full-time students receive $3,000 per semester and part-time students $1,500. Requires a 2.0 GPA, two recommendation letters, and a statement of purpose. Spring deadline is January 10.",
       "url": "https://www.aqqaluktrust.com/education-scholarships/",
-      "eligibility": {
-        "gpa_min": 2,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [
-          "Alaska"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "local",
-        "alaska-native"
-      ]
-    },
-    {
-      "id": 1750,
-      "name": "Calista Education and Culture Scholarship",
-      "organization": "Calista Education and Culture, Inc.",
-      "amount": 2500,
-      "amountLabel": "Varies",
-      "deadline": "2026-12-01",
-      "description": "For Calista Corporation voting shareholders and descendants of original shareholders who are Alaska Native and submit CDIB or tribal enrollment documentation. Academic applicants need a high school diploma or GED and a 2.0 GPA. Spring postmark deadline is December 1.",
-      "url": "https://www.calistaeducation.org/scholarships",
       "eligibility": {
         "gpa_min": 2,
         "grade_levels": [
@@ -59022,45 +55656,6 @@
         "gender": null,
         "majors": [
           "stem"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "state",
-        "deadline-approx"
-      ]
-    },
-    {
-      "id": 1760,
-      "name": "Paul Hagelbarger Memorial Scholarship",
-      "organization": "Alaska Society of Certified Public Accountants",
-      "amount": 2500,
-      "amountLabel": "Varies",
-      "deadline": "2026-11-20",
-      "description": "For Alaska students pursuing accounting degrees, administered by the Alaska Society of CPAs. Amounts vary; the annual deadline is November 20.",
-      "url": "https://www.akcpa.org/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [
-          "Alaska"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "business"
         ],
         "community_service": false,
         "athletics": false
@@ -61042,40 +57637,6 @@
       ]
     },
     {
-      "id": 1816,
-      "name": "NDFU Bergman Scholarship",
-      "organization": "North Dakota Farmers Union",
-      "amount": 1000,
-      "amountLabel": "$1,000",
-      "deadline": "2026-11-22",
-      "description": "Scholarship of $1,000 for Farmers Union Torchbearers who receive the award at the State Convention. Requires at least a 2.50 grade point average.",
-      "url": "https://ndfu.org/youth/scholarships/",
-      "eligibility": {
-        "gpa_min": 2.5,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman"
-        ],
-        "states": [
-          "North Dakota"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "local"
-      ]
-    },
-    {
       "id": 1817,
       "name": "NDFU Stanley Moore National Scholarship",
       "organization": "North Dakota Farmers Union",
@@ -62127,46 +58688,6 @@
       ]
     },
     {
-      "id": 1849,
-      "name": "Wokini Scholarship",
-      "organization": "South Dakota State University",
-      "amount": 5000,
-      "amountLabel": "Minimum $5,000 per year, up to five years",
-      "deadline": "2027-03-01",
-      "description": "For students who are tribally enrolled or have descendancy through a federally recognized tribe, including Alaska Natives, attending South Dakota State University full-time. Open to first-time, transfer, and graduate students in all majors; requires documentation of tribal enrollment or descendancy.",
-      "url": "https://www.sdstate.edu/wokini-initiative/american-indian-student-center/wokini-scholarship-requirements",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "grad_student"
-        ],
-        "states": [
-          "South Dakota"
-        ],
-        "ethnicity": [
-          "native_american"
-        ],
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "local",
-        "identity",
-        "native_american",
-        "renewable"
-      ]
-    },
-    {
       "id": 1850,
       "name": "Hagen-Harvey Scholarship (Richard Hagen-Minerva Harvey Memorial)",
       "organization": "South Dakota Department of Education",
@@ -62241,40 +58762,6 @@
       "tags": [
         "state",
         "field_specific"
-      ]
-    },
-    {
-      "id": 1852,
-      "name": "SDFU Foundation Scholarship",
-      "organization": "South Dakota Farmers Union Foundation",
-      "amount": 500,
-      "amountLabel": "$500 (three awards annually)",
-      "deadline": "2026-11-15",
-      "description": "Three $500 scholarships awarded annually to students whose parents are current South Dakota Farmers Union members and who commit to attending a South Dakota college, university, or technical institute.",
-      "url": "https://sdfu.org/education/youth-programs/scholarships/sdfu-foundation-scholarship/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "South Dakota"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "community",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "state",
-        "community"
       ]
     },
     {
@@ -63109,42 +59596,6 @@
       "renewable": false,
       "tags": [
         "state"
-      ]
-    },
-    {
-      "id": 1877,
-      "name": "Jon Borowicz Scholarship",
-      "organization": "Vermont Philharmonic",
-      "amount": 500,
-      "amountLabel": "$500",
-      "deadline": "2026-11-09",
-      "description": "For a high school student in Vermont pursuing music education. Supports continued study in music.",
-      "url": "https://scholaroo.nationaltoday.com/scholarship/jon-borowicz-scholarship/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior",
-          "high_school_junior"
-        ],
-        "states": [
-          "Vermont"
-        ],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "arts"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "creative",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "local"
       ]
     },
     {
@@ -64767,40 +61218,6 @@
       ]
     },
     {
-      "id": 1924,
-      "name": "Education Foundation of Sarasota County Scholarship",
-      "organization": "Education Foundation of Sarasota County",
-      "amount": 1000,
-      "amountLabel": "$1,000",
-      "deadline": "2026-12-01",
-      "description": "Award for recent Sarasota County public school graduates under age 24 enrolled in a 2- or 4-year college or vocational school with financial need.",
-      "url": "https://edfoundationsrq.org/scholarships/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [
-          "Florida"
-        ],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "need",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "local",
-        "need"
-      ]
-    },
-    {
       "id": 1925,
       "name": "Lion Dennis Dulniak Book Scholarship",
       "organization": "Oviedo-Winter Springs Lions Club",
@@ -65039,40 +61456,6 @@
       ]
     },
     {
-      "id": 1932,
-      "name": "Elks National Foundation Most Valuable Student Scholarship",
-      "organization": "Elks National Foundation (BPOE)",
-      "amount": 30000,
-      "amountLabel": "$4,000 to $30,000",
-      "deadline": "2026-11-12",
-      "description": "National competition for graduating high school seniors judged on scholarship, leadership, and financial need. 500 four year awards, with the top 20 scholars receiving $30,000 and the remaining 480 receiving $4,000. Applicants must be US citizens planning full time enrollment at an accredited US college.",
-      "url": "https://www.elks.org/scholars/scholarships/mvs.cfm",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": true,
-        "athletics": false
-      },
-      "category": "community",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "community",
-        "leadership",
-        "service-org",
-        "national"
-      ]
-    },
-    {
       "id": 1933,
       "name": "Elks National Foundation Legacy Awards",
       "organization": "Elks National Foundation (BPOE)",
@@ -65103,42 +61486,6 @@
         "community",
         "service-org",
         "membership",
-        "national"
-      ]
-    },
-    {
-      "id": 1934,
-      "name": "American Legion National High School Oratorical Contest",
-      "organization": "The American Legion",
-      "amount": 25000,
-      "amountLabel": "$2,000 to $25,000",
-      "deadline": "2026-12-01",
-      "description": "Public speaking scholarship contest on the US Constitution and the duties of citizens. Students advance from local to state to national rounds. The three national winners receive $25,000, $22,500, and $20,000, and every state winner in the first national round receives at least $2,000.",
-      "url": "https://www.legion.org/get-involved/youth-programs/oratorical-contest/about-the-oratorical-contest",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_junior",
-          "high_school_senior"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "community",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "community",
-        "civic",
-        "essay-contest",
-        "veterans-org",
         "national"
       ]
     },
@@ -65833,41 +62180,6 @@
       ]
     },
     {
-      "id": 1958,
-      "name": "Ron Brown Scholarship",
-      "organization": "Ron Brown Scholar Program",
-      "amount": 40000,
-      "amountLabel": "$40,000 over four years",
-      "deadline": "2026-12-01",
-      "description": "Highly selective four-year scholarship for Black and African American high school seniors who show academic excellence, leadership, and commitment to community service.",
-      "url": "https://ronbrown.org/ron-brown-scholarship/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [],
-        "ethnicity": [
-          "african_american"
-        ],
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": true,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "identity",
-        "african_american",
-        "leadership"
-      ]
-    },
-    {
       "id": 1959,
       "name": "Cobell Scholarship",
       "organization": "Indigenous Education, Inc.",
@@ -66316,40 +62628,6 @@
       ]
     },
     {
-      "id": 1974,
-      "name": "Mary McMillan Scholarship",
-      "organization": "American Physical Therapy Association",
-      "amount": 5000,
-      "amountLabel": "$5,000 (PT), $3,000 (PTA)",
-      "deadline": "2026-12-01",
-      "description": "Recognizes PT and PTA students within 12 months of graduating from a CAPTE-accredited program; requires APTA membership and nomination by the academic program.",
-      "url": "https://www.apta.org/for-students/scholarships-awards",
-      "eligibility": {
-        "gpa_min": 3,
-        "grade_levels": [
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "healthcare"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "physical_therapy"
-      ]
-    },
-    {
       "id": 1975,
       "name": "ADHA Institute Scholarship Program",
       "organization": "American Dental Hygienists' Association Institute",
@@ -66701,43 +62979,6 @@
       "tags": [
         "engineering",
         "manufacturing"
-      ]
-    },
-    {
-      "id": 1986,
-      "name": "Astronaut Scholarship",
-      "organization": "Astronaut Scholarship Foundation",
-      "amount": 15000,
-      "amountLabel": "Up to $15,000",
-      "deadline": "2027-03-31",
-      "description": "For sophomores and juniors at partner universities pursuing STEM bachelor's degrees who show research excellence; requires faculty nomination.",
-      "url": "https://www.astronautscholarship.org/programs/astronaut-scholarship/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "college_sophomore",
-          "college_junior"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "stem",
-          "engineering",
-          "computer_science"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "stem",
-        "research"
       ]
     },
     {
@@ -67326,41 +63567,6 @@
       ]
     },
     {
-      "id": 2014,
-      "name": "DAR Good Citizens Scholarship",
-      "organization": "National Society Daughters of the American Revolution",
-      "amount": 2500,
-      "amountLabel": "Varies (chapter, state, and national awards)",
-      "deadline": "2026-12-01",
-      "description": "Recognizes high school seniors who demonstrate dependability, service, leadership, and patriotism. Includes a timed essay administered under supervision. Awards are given at chapter, state, division, and national levels. US citizenship is not required.",
-      "url": "https://www.dar.org/national-society/scholarships/dar-related",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": true,
-        "athletics": false
-      },
-      "category": "community",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "community",
-        "civic",
-        "essay-contest",
-        "service-org",
-        "national"
-      ]
-    },
-    {
       "id": 2015,
       "name": "Madeline Pickett (Halbert) Cogswell Nursing Scholarship",
       "organization": "National Society Daughters of the American Revolution",
@@ -67648,43 +63854,6 @@
       "tags": [
         "national",
         "deadline-approx"
-      ],
-      "verifiedAt": "2026-09-13"
-    },
-    {
-      "id": 2039,
-      "name": "Designli Empowering Women in Tech Scholarship",
-      "organization": "Designli",
-      "amount": 3000,
-      "amountLabel": "$3,000",
-      "deadline": "2026-11-15",
-      "description": "Designli's $3,000 essay scholarship for women pursuing careers in technology, open to high school seniors, college, and graduate students.",
-      "url": "https://scholarships360.org/scholarships/search/designli-empowering-women-in-tech-essay-scholarship/",
-      "eligibility": {
-        "gpa_min": 0,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "national"
       ],
       "verifiedAt": "2026-09-13"
     },
@@ -68300,40 +64469,6 @@
       "verifiedAt": "2026-09-20"
     },
     {
-      "id": 2059,
-      "name": "NHS Scholarship",
-      "organization": "National Honor Society",
-      "amount": 2500,
-      "amountLabel": "$2 million across 600 students, up to $25,000",
-      "deadline": "2026-11-20",
-      "description": "The National Honor Society awards $2 million to 600 high school senior members each year based on the four pillars of scholarship, service, leadership and character. Applicants must be active NHS members in good standing planning to attend an accredited US college or trade school.",
-      "url": "https://www.nhs.us/scholarship/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": true,
-        "athletics": false
-      },
-      "category": "community",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "national",
-        "community-service",
-        "deadline-approx"
-      ],
-      "verifiedAt": "2026-09-20"
-    },
-    {
       "id": 2060,
       "name": "Girl Scouts Gold Award Scholarship",
       "organization": "Girl Scouts of the USA",
@@ -68700,42 +64835,6 @@
       "verifiedAt": "2026-09-20"
     },
     {
-      "id": 2070,
-      "name": "Ron Brown Signature Scholarship",
-      "organization": "Ron Brown Scholar Program",
-      "amount": 40000,
-      "amountLabel": "$40,000",
-      "deadline": "2026-12-01",
-      "description": "A four year award of $10,000 each year for African American high school seniors who show leadership, community service, and financial need.",
-      "url": "https://ronbrown.org/ron-brown-scholarship/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [],
-        "ethnicity": [
-          "african_american"
-        ],
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": true,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "national",
-        "identity",
-        "african-american"
-      ],
-      "verifiedAt": "2026-09-20"
-    },
-    {
       "id": 2072,
       "name": "CBC Spouses Education Scholarship",
       "organization": "Congressional Black Caucus Foundation",
@@ -68774,42 +64873,6 @@
         "identity",
         "african-american",
         "deadline-approx"
-      ],
-      "verifiedAt": "2026-09-20"
-    },
-    {
-      "id": 2073,
-      "name": "TMCF Eastern Area Links Finish Line Scholarship",
-      "organization": "Thurgood Marshall College Fund",
-      "amount": 1500,
-      "amountLabel": "Up to $1,500",
-      "deadline": "2026-12-01",
-      "description": "Seventy five need based awards of up to $1,500 for full time undergraduate seniors at listed TMCF member schools including Howard, Hampton, Morgan State and other eastern region HBCUs. Requires a 2.5 GPA and demonstrated financial need.",
-      "url": "https://tmcf.org/open-scholarships/2026-2027-tmcf-eastern-area-links-finish-line-scholarship/",
-      "eligibility": {
-        "gpa_min": 2.5,
-        "grade_levels": [
-          "college_senior"
-        ],
-        "states": [],
-        "ethnicity": [
-          "african_american"
-        ],
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "national",
-        "minority",
-        "hbcu"
       ],
       "verifiedAt": "2026-09-20"
     },
@@ -69016,41 +65079,6 @@
         "identity",
         "hispanic",
         "deadline-approx"
-      ],
-      "verifiedAt": "2026-09-20"
-    },
-    {
-      "id": 2079,
-      "name": "Ron Brown Scholar Program",
-      "organization": "Ron Brown Scholar Program",
-      "amount": 40000,
-      "amountLabel": "$40,000 over four years",
-      "deadline": "2026-12-01",
-      "description": "Awards 20 to 25 scholarships of $40,000 over four years to Black or African American high school seniors who excel academically, show leadership and demonstrate financial need. Final application deadline is December 1 with materials due December 15.",
-      "url": "https://www.ronbrown.org/program/ron-brown-scholarship/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [],
-        "ethnicity": [
-          "african_american"
-        ],
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "national",
-        "minority"
       ],
       "verifiedAt": "2026-09-20"
     },
@@ -71314,40 +67342,6 @@
       "verifiedAt": "2026-09-20"
     },
     {
-      "id": 2141,
-      "name": "Elks Most Valuable Student Competition",
-      "organization": "Elks National Foundation",
-      "amount": 50000,
-      "amountLabel": "Up to $12,500 over four years",
-      "deadline": "2026-11-12",
-      "description": "National competition for high school seniors judged on scholarship, financial need, and leadership. 500 four year awards are given annually to US citizens.",
-      "url": "https://www.elks.org/scholars/scholarships/mvs.cfm",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "national",
-        "civic",
-        "high-value"
-      ],
-      "verifiedAt": "2026-09-20"
-    },
-    {
       "id": 2142,
       "name": "Ritchie-Jennings Memorial Scholarship",
       "organization": "Association of Certified Fraud Examiners",
@@ -71538,42 +67532,6 @@
         "retail",
         "association",
         "deadline-approx"
-      ],
-      "verifiedAt": "2026-09-20"
-    },
-    {
-      "id": 2149,
-      "name": "Ron Brown Scholar Program",
-      "organization": "Ron Brown Scholar Program",
-      "amount": 40000,
-      "amountLabel": "$40,000, $10,000 per year",
-      "deadline": "2026-12-01",
-      "description": "Awards 20 scholarships annually to Black and African American high school seniors who show academic excellence, leadership, and commitment to public service.",
-      "url": "https://ronbrown.org/ron-brown-scholarship/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior"
-        ],
-        "states": [],
-        "ethnicity": [
-          "african_american"
-        ],
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "national",
-        "minority",
-        "high-value"
       ],
       "verifiedAt": "2026-09-20"
     },
@@ -72517,45 +68475,6 @@
       "verifiedAt": "2026-09-20"
     },
     {
-      "id": 2179,
-      "name": "ANNA Career Mobility Scholarships",
-      "organization": "American Nephrology Nurses Association",
-      "amount": 2000,
-      "amountLabel": "$2,000",
-      "deadline": "2026-11-15",
-      "description": "Multiple career mobility scholarships help ANNA members pursue a BSN or advanced nursing degree, including awards of $2,000 to $3,000. Applications open in June and close November 15.",
-      "url": "https://www.annanurse.org/membership/awards-grants-scholarships/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "healthcare"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "national",
-        "deadline-approx"
-      ],
-      "verifiedAt": "2026-09-20"
-    },
-    {
       "id": 2180,
       "name": "NSPE Auxiliary Legacy Scholarship",
       "organization": "National Society of Professional Engineers",
@@ -72670,84 +68589,6 @@
       "verifiedAt": "2026-09-20"
     },
     {
-      "id": 2183,
-      "name": "AMTA Rick Boden Healer at Heart Scholarship",
-      "organization": "American Massage Therapy Association",
-      "amount": 10000,
-      "amountLabel": "$10,000",
-      "deadline": "2026-11-30",
-      "description": "A $10,000 scholarship for students enrolled in a massage therapy education program who plan to incorporate massage into promoting community health. Applications are due November 30 and the recipient is announced in January 2027.",
-      "url": "https://www.amtamassage.org/scholarships",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "healthcare"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "national"
-      ],
-      "verifiedAt": "2026-09-20"
-    },
-    {
-      "id": 2184,
-      "name": "EEFA Scholarship Program",
-      "organization": "Engineering Education Foundation of America",
-      "amount": 2500,
-      "amountLabel": "Varies",
-      "deadline": "2027-04-30",
-      "description": "The Engineering Education Foundation of America awards scholarships to students pursuing bachelor's or master's degrees in engineering or land surveying at ABET accredited institutions. The spring cycle closes April 30.",
-      "url": "https://engineeringfoundation.org/application",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "engineering"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "national",
-        "engineering",
-        "foundation",
-        "deadline-approx"
-      ],
-      "verifiedAt": "2026-09-20"
-    },
-    {
       "id": 2185,
       "name": "AMA Foundation Physicians of Tomorrow Scholarships",
       "organization": "American Medical Association Foundation",
@@ -72821,44 +68662,6 @@
         "women",
         "association",
         "deadline-approx"
-      ],
-      "verifiedAt": "2026-09-20"
-    },
-    {
-      "id": 2187,
-      "name": "ONS Congress Scholarships",
-      "organization": "Oncology Nursing Foundation",
-      "amount": 2000,
-      "amountLabel": "Up to $2,000",
-      "deadline": "2026-12-01",
-      "description": "Scholarships up to $2,000 cover registration, travel and per diem to attend the ONS Congress, including a dedicated award for a student nurse pursuing oncology nursing. Applications open September 15, 2026 and are due December 1, 2026.",
-      "url": "https://www.onfgivesback.org/funding-for-nurses/congress/ons-congress-scholarships",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "healthcare"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "national"
       ],
       "verifiedAt": "2026-09-20"
     },
@@ -74588,44 +70391,6 @@
       ]
     },
     {
-      "id": 2240,
-      "name": "ABHMS Scholarship Program",
-      "organization": "American Baptist Home Mission Societies",
-      "amount": 1500,
-      "amountLabel": "$1,500",
-      "deadline": "2027-04-15",
-      "description": "Awards scholarships typically ranging from $750 to $1,500 to American Baptist church members enrolled at accredited colleges, universities, or seminaries in the United States or Puerto Rico.",
-      "url": "https://abhms.org/empowering-leaders/scholarships-grants",
-      "eligibility": {
-        "gpa_min": 2.5,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": true,
-      "tags": [
-        "national",
-        "religious",
-        "baptist"
-      ]
-    },
-    {
       "name": "SWE Scholarship Program",
       "organization": "Society of Women Engineers",
       "amount": 2500,
@@ -74817,75 +70582,6 @@
         "deadline-approx"
       ],
       "id": 2245
-    },
-    {
-      "name": "Zonta Women in Business Leadership Award",
-      "organization": "Zonta International",
-      "amount": 10000,
-      "amountLabel": "$10,000",
-      "deadline": "2026-11-15",
-      "description": "Awards 10 international awards of 10,000 dollars to women aged 18 to 35 who show leadership, entrepreneurial spirit, and ethical conduct in a business related field of study or industry. Applicants apply through a local Zonta club.",
-      "url": "https://www.zonta.org/Web/Programs/Education/Zonta_Women_in_Business_Leadership_Award.aspx",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": "female",
-        "majors": [
-          "business"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "national",
-        "deadline-approx"
-      ],
-      "id": 2246
-    },
-    {
-      "name": "Zonta Young Women in Leadership Award",
-      "organization": "Zonta International",
-      "amount": 5000,
-      "amountLabel": "$5,000",
-      "deadline": "2027-03-01",
-      "description": "Recognizes young women aged 16 to 19 for leadership skills and a commitment to public service and civic causes. Zonta offers 37 international awards of 5,000 dollars, and applications start with a local Zonta club.",
-      "url": "https://www.zonta.org/Web/Web/Programs/Education/Zonta_Young_Women_in_Leadership_Award.aspx",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_junior",
-          "high_school_senior"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": "female",
-        "majors": null,
-        "community_service": true,
-        "athletics": false
-      },
-      "category": "community",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "national",
-        "deadline-approx"
-      ],
-      "id": 2247
     },
     {
       "name": "EFWA Scholarships",
@@ -75724,40 +71420,6 @@
       ]
     },
     {
-      "id": 2274,
-      "name": "NALP Foundation Scholarship",
-      "organization": "National Association of Landscape Professionals Foundation",
-      "amount": 2500,
-      "amountLabel": "Varies",
-      "deadline": "2026-11-20",
-      "description": "Awards for students enrolled in landscape contracting, horticulture, and turf programs who are preparing for careers in the landscape industry. Applications are reviewed by industry professionals.",
-      "url": "https://www.landscapeprofessionals.org/NALPFoundation/NALPFoundation/Scholarships.aspx",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "national"
-      ]
-    },
-    {
       "id": 2275,
       "name": "GCSAA Scholars Competition",
       "organization": "Golf Course Superintendents Association of America",
@@ -75824,38 +71486,6 @@
       "tags": [
         "national",
         "deadline-approx"
-      ]
-    },
-    {
-      "id": 2277,
-      "name": "AWS Welder Training Scholarship",
-      "organization": "American Welding Society Foundation",
-      "amount": 2500,
-      "amountLabel": "Varies",
-      "deadline": "2026-11-30",
-      "description": "Scholarships for students enrolled in welding certificate programs that are less than two years long. The foundation awards more than $2.7 million each year across its programs.",
-      "url": "https://scholarship.aws.org/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "national"
       ]
     },
     {
@@ -75944,39 +71574,6 @@
           "college_sophomore",
           "college_junior",
           "college_senior"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "merit",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "national"
-      ]
-    },
-    {
-      "id": 2282,
-      "name": "SkillsUSA Scholarships and Grants",
-      "organization": "SkillsUSA",
-      "amount": 2500,
-      "amountLabel": "Varies",
-      "deadline": "2026-11-20",
-      "description": "Scholarship and grant opportunities reserved for SkillsUSA members who are training in trade and technical programs. Sponsors add new awards through the year and the amounts change.",
-      "url": "https://www.skillsusa.org/recognition/scholarships-and-grants/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "high_school_senior",
-          "college_freshman",
-          "college_sophomore"
         ],
         "states": [],
         "ethnicity": null,
@@ -77751,74 +73348,6 @@
       ]
     },
     {
-      "name": "Selected Professions Fellowships",
-      "organization": "American Association of University Women (AAUW)",
-      "amount": 2500,
-      "amountLabel": "Varies",
-      "deadline": "2026-12-01",
-      "description": "Supports women earning their first master's or professional degree in fields where women are underrepresented, with a focus on science, technology, engineering, and mathematics. Fellowships help cover tuition and living costs at accredited institutions in the United States.",
-      "url": "https://www.aauw.org/resources/programs/fellowships-grants/selected-professions-fellowship-program/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": "female",
-        "majors": [
-          "stem",
-          "computer_science",
-          "engineering"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "national",
-        "deadline-approx"
-      ],
-      "id": 2343
-    },
-    {
-      "name": "Career Development Grants",
-      "organization": "American Association of University Women (AAUW)",
-      "amount": 8000,
-      "amountLabel": "$8,000",
-      "deadline": "2026-11-15",
-      "description": "Awards up to 8,000 dollars to women pursuing a certificate, credential, or short term training program in a field where women are underrepresented, including science, technology, engineering, and mathematics. Funds help women enter, return to, or advance in the workforce.",
-      "url": "https://www.aauw.org/resources/programs/fellowships-grants/career-development-grants/",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": "female",
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "national",
-        "deadline-approx"
-      ],
-      "id": 2344
-    },
-    {
       "name": "EWISP Scholarship",
       "organization": "Executive Women International",
       "amount": 2500,
@@ -79491,46 +75020,6 @@
       "id": 2390
     },
     {
-      "name": "Hozho Foundation Scholarship",
-      "organization": "Hozho Foundation",
-      "amount": 2500,
-      "amountLabel": "Varies",
-      "deadline": "2026-11-30",
-      "description": "Scholarships for Navajo students pursuing college, trade school, or other higher education programs, with a preference for students who demonstrate financial need.",
-      "url": "https://hozhofoundation.org/scholarships",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": [
-          "native_american"
-        ],
-        "financial_need": true,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": null,
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "identity",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "national",
-        "identity",
-        "need-based"
-      ],
-      "verifiedAt": "2026-11-09",
-      "id": 2391
-    },
-    {
       "name": "Dakota Indian Foundation Scholarship",
       "organization": "Dakota Indian Foundation",
       "amount": 2500,
@@ -80258,44 +75747,6 @@
       "tags": [
         "national",
         "deadline-approx"
-      ],
-      "verifiedAt": "2026-09-06"
-    },
-    {
-      "id": 2411,
-      "name": "IISE Scholarships and Fellowships",
-      "organization": "Institute of Industrial and Systems Engineers",
-      "amount": 4000,
-      "amountLabel": "Up to $4,000",
-      "deadline": "2026-11-15",
-      "description": "Awards valued up to $4,000 recognize undergraduate and graduate industrial engineering students for academic excellence and campus leadership. Nominations open September 15 and must be submitted by November 15.",
-      "url": "https://www.iise.org/details.aspx?id=857",
-      "eligibility": {
-        "gpa_min": null,
-        "grade_levels": [
-          "college_freshman",
-          "college_sophomore",
-          "college_junior",
-          "college_senior",
-          "grad_student"
-        ],
-        "states": [],
-        "ethnicity": null,
-        "financial_need": false,
-        "first_gen": false,
-        "military": false,
-        "gender": null,
-        "majors": [
-          "engineering"
-        ],
-        "community_service": false,
-        "athletics": false
-      },
-      "category": "stem",
-      "noEssay": false,
-      "renewable": false,
-      "tags": [
-        "national"
       ],
       "verifiedAt": "2026-09-06"
     },
