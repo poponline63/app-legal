@@ -33,6 +33,26 @@ const VALID_ETH = new Set(['prefer_not_to_say', 'african_american', 'hispanic', 
 const CATEGORY = { diversity: 'identity', field_specific: 'stem' };
 const LEADGEN = /bold\.org|niche\.com|scholarshipowl|scholarships\.com\/sweep|going-merry|goingmerry|appily\.com/i;
 
+// Tracking tags that never change which page a link opens. Other query values
+// are kept, since they can pick a different award on the same page.
+const TRACKING = /^(utm_[a-z0-9_]+|fbclid|gclid|gbraid|wbraid|dclid|msclkid|yclid|mc_cid|mc_eid|_hsenc|_hsmi|igshid)$/i;
+/** Dedup form of a URL: http/https, www., a trailing slash, the #fragment and tracking tags do not count. */
+function urlKey(url) {
+  try {
+    const u = new URL(url);
+    const query = u.search.slice(1).split('&').filter((p) => p && !TRACKING.test(p.split('=')[0])).join('&');
+    return u.host.replace(/^www\./i, '') + u.pathname.replace(/\/+$/, '') + (query ? `?${query}` : '');
+  } catch {
+    return String(url);
+  }
+}
+const dedupKey = (name, url) => (name + '|' + urlKey(url)).toLowerCase();
+
+// Fields the validator requires that this script does not fill in itself (id,
+// amount and eligibility are set below). A candidate missing one is skipped,
+// so it cannot break the live feed.
+const REQUIRED = ['name', 'organization', 'amountLabel', 'deadline', 'description', 'url', 'category', 'noEssay', 'renewable'];
+
 const guardArr = (arr, valid) => Array.isArray(arr) ? (arr.filter((x) => valid.has(x)).length ? arr.filter((x) => valid.has(x)) : null) : null;
 
 const raw = JSON.parse(readFileSync(resolve(input), 'utf8'));
@@ -40,13 +60,15 @@ const hosted = JSON.parse(readFileSync(HOSTED, 'utf8'));
 const bundled = JSON.parse(readFileSync(BUNDLED, 'utf8'));
 const bundledArr = Array.isArray(bundled) ? bundled : bundled.scholarships;
 
-const seen = new Set([...hosted.scholarships, ...bundledArr].map((s) => (s.name + '|' + s.url).toLowerCase()));
+const seen = new Set([...hosted.scholarships, ...bundledArr].map((s) => dedupKey(s.name, s.url)));
 let nextId = Math.max(...hosted.scholarships.map((s) => s.id), ...bundledArr.map((s) => s.id)) + 1;
 
 const normalized = [];
 for (const s of raw) {
+  const missing = REQUIRED.filter((f) => s[f] === undefined || s[f] === null);
+  if (missing.length) { console.error(`skip "${s.name}": missing required ${missing.join(', ')}`); continue; }
   if (LEADGEN.test(decode(s.url))) continue;
-  const key = (decode(s.name) + '|' + decode(s.url)).toLowerCase();
+  const key = dedupKey(decode(s.name), decode(s.url));
   if (seen.has(key)) continue;
   seen.add(key);
   const { source_note, ...rest } = s;

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { sandbox, entry, feed, knownBug } from './helpers/sandbox.mjs';
+import { sandbox, entry, feed } from './helpers/sandbox.mjs';
 
 const SCRIPT = 'merge-discovery.mjs';
 
@@ -143,7 +143,7 @@ test('without a passed.json argument it prints usage and fails', async (t) => {
   assert.match(r.stderr, /usage/);
 });
 
-test('a near-duplicate URL of a live row is not added as a second scholarship', knownBug('dedup compares name+url as exact lowercase text, so a trailing slash, http vs https, www, or a tracking query adds the same award again under a new id'), async (t) => {
+test('a near-duplicate URL of a live row is not added as a second scholarship', async (t) => {
   const live = entry({ id: 1, name: 'Example Science Scholarship', url: 'https://example.org/apply' });
   const variants = [
     'https://example.org/apply/',
@@ -158,7 +158,16 @@ test('a near-duplicate URL of a live row is not added as a second scholarship', 
   assert.equal((await box.readHosted()).scholarships.length, 1);
 });
 
-test('the merged feed still passes the validator when a candidate is missing a required field', knownBug('merge-discovery does not check required fields, so a candidate missing e.g. deadline or amountLabel is merged and the feed then fails validation'), async (t) => {
+test('a URL that differs from a live row only in a non-tracking query value is a new scholarship', async (t) => {
+  const live = entry({ id: 1, name: 'Example Science Scholarship', url: 'https://example.org/apply?award=7' });
+  const box = await mergeBox({ hosted: [live], passed: [candidate({ name: live.name, url: 'https://example.org/apply?award=8&utm_source=x' })] });
+  t.after(box.cleanup);
+  const r = await box.run(SCRIPT, [box.passed]);
+  assert.equal(r.code, 0, r.stderr);
+  assert.equal((await box.readHosted()).scholarships.length, 2);
+});
+
+test('the merged feed still passes the validator when a candidate is missing a required field', async (t) => {
   const missingDeadline = candidate({ name: 'No deadline', url: 'https://nd.example.org/' });
   delete missingDeadline.deadline;
   const missingLabel = candidate({ name: 'No label', url: 'https://nl.example.org/' });
