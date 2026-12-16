@@ -77,6 +77,10 @@ function prune(list) {
 const hosted = readJson(HOSTED);
 const h = prune(hosted.scholarships);
 const before = hosted.scholarships.length;
+if (h.kept.length === 0) {
+  console.error(`REFUSED: pruning would leave the live feed empty (${before} rows, expired ${h.expired.length}, dead links ${h.dead.length}). Nothing written.`);
+  process.exit(1);
+}
 hosted.scholarships = h.kept;
 hosted.version = Number(hosted.version || 0) + 1;
 hosted.updatedAt = TODAY;
