@@ -152,3 +152,16 @@ The dataset is the product, and a wrong link costs a student a real opportunity.
 Give it the next unused `id`, fill in every required field, and run the
 validator. New ids show up in the app with a NEW badge for students who have
 opened the app before.
+
+## Tests for the feed scripts
+
+```bash
+npm test                   # or: node --test test/*.test.mjs
+npm run test:known-bugs    # also runs the tests for known bugs; these fail until fixed
+```
+
+No dependencies. Needs Node 20.6 or newer (run here on Node 22). Each test copies the script it covers into a
+temp folder with fixture feeds, so the real `scholarships.json` and the app's
+bundled copy are never touched. The link checkers run against a local stub
+server, and a preload blocks any request to a non-local host. Tests that pin a
+known bug are skipped with a `BUG:` reason until the bug is fixed.
