@@ -1,6 +1,6 @@
 import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
-import { sandbox, entry, feed, knownBug } from './helpers/sandbox.mjs';
+import { sandbox, entry, feed } from './helpers/sandbox.mjs';
 import { stubServer, reply } from './helpers/stub-server.mjs';
 
 const SCRIPT = 'validate-scholarships.mjs';
@@ -191,7 +191,7 @@ for (const tz of ['UTC', 'America/Phoenix', 'Pacific/Honolulu']) {
 }
 
 for (const tz of ['Asia/Tokyo', 'Europe/Berlin']) {
-  test(`time zone ${tz}: a valid feed passes`, knownBug('isIsoDate builds a local-midnight Date and compares its UTC date, so east of UTC every valid date (updatedAt and all deadlines) is rejected'), async () => {
+  test(`time zone ${tz}: a valid feed passes`, async () => {
     const r = await validate(broken(() => {}), { tz });
     assert.equal(r.code, 0, r.stdout);
   });

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { sandbox, entry, feed, knownBug } from './helpers/sandbox.mjs';
+import { sandbox, entry, feed } from './helpers/sandbox.mjs';
 
 const SCRIPT = 'roll-deadlines.mjs';
 
@@ -82,10 +82,10 @@ for (const tz of ['UTC', 'America/Phoenix', 'America/Los_Angeles', 'Pacific/Hono
   });
 }
 
-// BUG: nextCycle() parses the new date at local midnight but reads getUTCDate().
-// East of UTC that is the previous day, so every rolled deadline becomes the 28th.
+// nextCycle() used to read getUTCDate() of a local-midnight date, which east of
+// UTC is the previous day, so every rolled deadline became the 28th.
 for (const tz of ['Asia/Tokyo', 'Europe/Berlin', 'Pacific/Auckland']) {
-  test(`time zone ${tz}: a rolled date keeps its month and day`, knownBug('nextCycle uses getUTCDate on a local-midnight date, so east of UTC every rolled deadline lands on the 28th'), async (t) => {
+  test(`time zone ${tz}: a rolled date keeps its month and day`, async (t) => {
     const box = await rollBox([entry({ id: 1, deadline: '2026-03-15' })]);
     t.after(box.cleanup);
     await box.run(SCRIPT, ['--date', '2026-12-16'], { tz });
@@ -175,14 +175,14 @@ test('hosted and bundled counts that differ make the run fail', async (t) => {
   assert.match(r.stderr, /MISMATCH/);
 });
 
-test('a deadline more than a year old ends up in the future after rolling', knownBug('rolls only one year, so a deadline two or more cycles old stays in the past (and stays expired in the app)'), async (t) => {
+test('a deadline more than a year old ends up in the future after rolling', async (t) => {
   const box = await rollBox([entry({ id: 1, deadline: '2024-05-01' })]);
   t.after(box.cleanup);
   await box.run(SCRIPT, ['--date', '2026-12-16']);
   assert.ok((await box.readHosted()).scholarships[0].deadline >= '2026-12-16');
 });
 
-test('a malformed --date never writes an invalid updatedAt', knownBug('a bad --date value (e.g. 2026-13-01) is not rejected; the script writes updatedAt "NaN-NaN-NaN" and exits 0'), async (t) => {
+test('a malformed --date never writes an invalid updatedAt', async (t) => {
   const box = await rollBox([entry({ id: 1 })]);
   t.after(box.cleanup);
   const before = await box.rawHosted();
