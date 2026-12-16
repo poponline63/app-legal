@@ -1,0 +1,9 @@
+{
+  "name": "app-legal",
+  "private": true,
+  "description": "Tests for the ScholarMe feed scripts in data/. No dependencies.",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:known-bugs": "RUN_KNOWN_BUGS=1 node --test test/*.test.mjs"
+  }
+}
