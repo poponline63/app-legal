@@ -30,6 +30,14 @@ const dateFlag = args.indexOf('--date');
 const DRY = args.includes('--dry');
 const today = dateFlag >= 0 ? new Date(`${args[dateFlag + 1]}T00:00:00`) : new Date();
 today.setHours(0, 0, 0, 0);
+if (dateFlag >= 0) {
+  const want = args[dateFlag + 1];
+  const got = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
+  if (got !== want) {
+    console.error(`Bad --date ${JSON.stringify(want)}: expected a real YYYY-MM-DD date. Nothing written.`);
+    process.exit(1);
+  }
+}
 
 const LEADGEN = /bold\.org|niche\.com|scholarshipowl|going-merry|goingmerry|appily\.com|unigo\.com|fastweb\.com|scholarships\.com\/sweep/i;
 
@@ -37,7 +45,7 @@ const LEADGEN = /bold\.org|niche\.com|scholarshipowl|going-merry|goingmerry|appi
 function nextCycle(iso) {
   const [y, m, d] = iso.split('-').map(Number);
   const target = `${y + 1}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
-  if (new Date(`${target}T00:00:00`).getUTCDate() === d) return target;
+  if (new Date(`${target}T00:00:00`).getDate() === d) return target;
   return `${y + 1}-${String(m).padStart(2, '0')}-28`;
 }
 
@@ -50,7 +58,9 @@ function clean(list) {
     const due = new Date(`${s.deadline}T00:00:00`);
     if (!Number.isNaN(due.getTime()) && due < today) {
       const was = s.deadline;
-      s.deadline = nextCycle(s.deadline);
+      // Keep rolling until it is due today or later, so a deadline two or more
+      // cycles old does not stay expired.
+      do { s.deadline = nextCycle(s.deadline); } while (new Date(`${s.deadline}T00:00:00`) < today);
       s.tags = Array.isArray(s.tags) ? s.tags : [];
       if (!s.tags.includes('deadline-approx')) s.tags.push('deadline-approx');
       rolled.push(`${s.name}: ${was} -> ${s.deadline}`);

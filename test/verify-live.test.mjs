@@ -4,7 +4,7 @@
 import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { sandbox, entry, feed, knownBug } from './helpers/sandbox.mjs';
+import { sandbox, entry, feed } from './helpers/sandbox.mjs';
 import { stubServer, reply } from './helpers/stub-server.mjs';
 
 const SCRIPT = 'verify-live.mjs';
@@ -133,6 +133,6 @@ test('the markdown report carries the same counts', () => {
   assert.match(md, /Redirected \(URL moved\): \*\*1\*\*/);
 });
 
-test('a page that answers HEAD with 404 but GET with 200 is not reported broken', knownBug('HEAD 404/410 is trusted without a GET retry, so a live page on a host that mishandles HEAD is reported dead and the weekly prune deletes it'), () => {
+test('a page that answers HEAD with 404 but GET with 200 is not reported broken', () => {
   assert.ok(!idsOf(report.brokenList).includes(byId['/head-404-get-200']));
 });

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { sandbox, entry, feed, knownBug } from './helpers/sandbox.mjs';
+import { sandbox, entry, feed } from './helpers/sandbox.mjs';
 
 const SCRIPT = 'prune-feed.mjs';
 const ids = (f) => (Array.isArray(f) ? f : f.scholarships).map((s) => s.id);
@@ -150,7 +150,7 @@ test('--dry writes nothing', async (t) => {
   assert.deepEqual(await box.listDiscover(), []);
 });
 
-test('pruning never empties the live feed', knownBug('when every row is expired or dead, prune-feed writes an empty scholarships list and exits 0 (only the later validator step stops it)'), async (t) => {
+test('pruning never empties the live feed', async (t) => {
   const box = await pruneBox([entry({ id: 1, deadline: '2026-01-01' }), entry({ id: 2 })]);
   t.after(box.cleanup);
   const before = await box.rawHosted();
