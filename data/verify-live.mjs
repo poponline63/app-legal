@@ -32,9 +32,10 @@ async function checkUrl(url) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
   try {
-    // Some hosts reject HEAD; fall back to a ranged GET.
+    // Some hosts reject or mishandle HEAD (even answering 404/410 for a live
+    // page); fall back to a ranged GET before calling a page blocked or dead.
     let res = await fetch(url, { method: 'HEAD', redirect: 'follow', signal: controller.signal, headers: { 'user-agent': UA } });
-    if (res.status === 405 || res.status === 403 || res.status === 501) {
+    if ([403, 404, 405, 410, 501].includes(res.status)) {
       res = await fetch(url, { method: 'GET', redirect: 'follow', signal: controller.signal, headers: { 'user-agent': UA, range: 'bytes=0-2048' } });
     }
     return { ok: res.status >= 200 && res.status < 400, status: res.status, finalUrl: res.url };
